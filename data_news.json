@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-11",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [],
-    "reports": []
-  },
-  {
     "date": "2026-10-12",
     "time": "09:00",
     "period": "早间",
@@ -15011,5 +15004,23 @@
     "period": "早间",
     "announcements": [],
     "reports": []
+  },
+  {
+    "date": "2026-11-29",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [],
+    "reports": [
+      {
+        "code": "301338",
+        "name": "凯格精机",
+        "title": "公司动态研究报告：锡膏印刷单项冠军筑基，封装与光模块接力成长",
+        "org": "华鑫证券",
+        "rating": "",
+        "date": "2026-11-29",
+        "digest": "",
+        "infoCode": "AP202611291832157295"
+      }
+    ]
   }
 ]
