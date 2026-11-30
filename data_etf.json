@@ -11250,70 +11250,70 @@
         "name": "半导体设备ETF国泰",
         "code": "159516",
         "pct": 10.1,
-        "amount": 305634.0,
+        "amount": 307130.0,
         "category": "芯片/半导体"
       },
       {
         "name": "半导体ETF鹏华",
         "code": "159813",
         "pct": 10.06,
-        "amount": 67658.0,
+        "amount": 69656.0,
         "category": "芯片/半导体"
       },
       {
         "name": "半导体ETF国联安",
         "code": "512480",
         "pct": 10.05,
-        "amount": 225602.0,
+        "amount": 228252.0,
         "category": "芯片/半导体"
       },
       {
         "name": "芯片ETF华夏",
         "code": "159995",
         "pct": 10.05,
-        "amount": 125024.0,
+        "amount": 126501.0,
         "category": "芯片/半导体"
       },
       {
         "name": "专精特新ETF富国",
         "code": "563210",
         "pct": 10.04,
-        "amount": 1688.0,
+        "amount": 1704.0,
         "category": null
       },
       {
         "name": "芯片ETF景顺",
         "code": "159560",
         "pct": 10.04,
-        "amount": 4551.0,
+        "amount": 4602.0,
         "category": "芯片/半导体"
+      },
+      {
+        "name": "信创ETF国泰",
+        "code": "159537",
+        "pct": 10.03,
+        "amount": 1608.0,
+        "category": "计算机/信创"
+      },
+      {
+        "name": "信创ETF广发",
+        "code": "159539",
+        "pct": 10.03,
+        "amount": 1375.0,
+        "category": "计算机/信创"
       },
       {
         "name": "芯片ETF国泰",
         "code": "512760",
         "pct": 10.02,
-        "amount": 83999.0,
+        "amount": 85195.0,
         "category": "芯片/半导体"
       },
       {
         "name": "芯片ETF易方达",
         "code": "516350",
         "pct": 10.02,
-        "amount": 26428.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "芯片ETF汇添富",
-        "code": "516920",
-        "pct": 10.01,
-        "amount": 6195.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "半导体龙头ETF工银",
-        "code": "159665",
-        "pct": 10.01,
-        "amount": 7563.0,
+        "amount": 26551.0,
         "category": "芯片/半导体"
       }
     ]
