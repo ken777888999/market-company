@@ -1,261 +1,5 @@
 [
   {
-    "date": "2026-10-12",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [
-      {
-        "art_code": "AN202610121830371876",
-        "title": "国恩股份:第六届董事会第四次会议决议公告",
-        "date": "2026-10-13",
-        "time": "20:11",
-        "category": "董事会决议公告",
-        "codes": [
-          "002768"
-        ],
-        "names": [
-          "国恩股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002768/AN202610121830371876.html"
-      },
-      {
-        "art_code": "AN202610121830371879",
-        "title": "国恩股份:关于收购四川中氟能新材料科技有限公司80%股权的公告",
-        "date": "2026-10-13",
-        "time": "20:11",
-        "category": "收购出售资产/股权",
-        "codes": [
-          "002768"
-        ],
-        "names": [
-          "国恩股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002768/AN202610121830371879.html"
-      },
-      {
-        "art_code": "AN202610121830369611",
-        "title": "中微公司:关于公司对外投资暨关联交易的公告",
-        "date": "2026-10-13",
-        "time": "18:29",
-        "category": "对外项目投资,关联交易",
-        "codes": [
-          "688012"
-        ],
-        "names": [
-          "中微公司"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688012/AN202610121830369611.html"
-      },
-      {
-        "art_code": "AN202610121830369185",
-        "title": "长鑫科技:2026年第二次临时股东会会议资料",
-        "date": "2026-10-13",
-        "time": "18:12",
-        "category": "股东大会资料",
-        "codes": [
-          "688825"
-        ],
-        "names": [
-          "长鑫科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688825/AN202610121830369185.html"
-      },
-      {
-        "art_code": "AN202610121830368883",
-        "title": "领先股份:北京市中伦(深圳)律师事务所关于深圳市领先半导体科技产业股份有限公司2026年第五次临时股东会的法律意见书",
-        "date": "2026-10-13",
-        "time": "18:03",
-        "category": "法律意见书",
-        "codes": [
-          "603991"
-        ],
-        "names": [
-          "领先股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603991/AN202610121830368883.html"
-      },
-      {
-        "art_code": "AN202610121830368884",
-        "title": "领先股份:2026年第五次临时股东会决议公告",
-        "date": "2026-10-13",
-        "time": "18:03",
-        "category": "股东大会决议公告,高管人员任职变动",
-        "codes": [
-          "603991"
-        ],
-        "names": [
-          "领先股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603991/AN202610121830368884.html"
-      },
-      {
-        "art_code": "AN202610121830367458",
-        "title": "株冶集团:株冶集团关于董事会延期换届的提示性公告",
-        "date": "2026-10-13",
-        "time": "17:37",
-        "category": "高管人员任职变动",
-        "codes": [
-          "600961"
-        ],
-        "names": [
-          "株冶集团"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/600961/AN202610121830367458.html"
-      },
-      {
-        "art_code": "AN202610121830367456",
-        "title": "株冶集团:湖南君见律师事务所关于株洲冶炼集团股份有限公司2026年第二次临时股东会的法律意见书",
-        "date": "2026-10-13",
-        "time": "17:37",
-        "category": "法律意见书",
-        "codes": [
-          "600961"
-        ],
-        "names": [
-          "株冶集团"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/600961/AN202610121830367456.html"
-      },
-      {
-        "art_code": "AN202610121830367457",
-        "title": "株冶集团:株冶集团2026年第二次临时股东会决议公告",
-        "date": "2026-10-13",
-        "time": "17:37",
-        "category": "股东大会决议公告",
-        "codes": [
-          "600961"
-        ],
-        "names": [
-          "株冶集团"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/600961/AN202610121830367457.html"
-      },
-      {
-        "art_code": "AN202610121830365816",
-        "title": "兆易创新:H股公告-翌日披露报表",
-        "date": "2026-10-13",
-        "time": "17:11",
-        "category": "其他",
-        "codes": [
-          "603986"
-        ],
-        "names": [
-          "兆易创新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603986/AN202610121830365816.html"
-      },
-      {
-        "art_code": "AN202610121830365760",
-        "title": "兆易创新:兆易创新关于以集中竞价交易方式回购A股股份的进展公告",
-        "date": "2026-10-13",
-        "time": "17:10",
-        "category": "回购进展情况",
-        "codes": [
-          "603986"
-        ],
-        "names": [
-          "兆易创新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603986/AN202610121830365760.html"
-      },
-      {
-        "art_code": "AN202610121830365308",
-        "title": "东山精密:关于刊发H股发行聆讯后资料集的公告",
-        "date": "2026-10-13",
-        "time": "16:58",
-        "category": "其他",
-        "codes": [
-          "002384"
-        ],
-        "names": [
-          "东山精密"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002384/AN202610121830365308.html"
-      },
-      {
-        "art_code": "AN202610121830365310",
-        "title": "东山精密:公司章程(草案)(H股发行上市后适用)",
-        "date": "2026-10-13",
-        "time": "16:58",
-        "category": "其他,公司章程",
-        "codes": [
-          "002384"
-        ],
-        "names": [
-          "东山精密"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002384/AN202610121830365310.html"
-      },
-      {
-        "art_code": "AN202610121830365313",
-        "title": "东山精密:关于修订公司于H股发行上市后适用的《公司章程(草案)》的公告",
-        "date": "2026-10-13",
-        "time": "16:58",
-        "category": "公司章程修订,其他",
-        "codes": [
-          "002384"
-        ],
-        "names": [
-          "东山精密"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002384/AN202610121830365313.html"
-      },
-      {
-        "art_code": "AN202610121830365324",
-        "title": "东山精密:第七届董事会第五次会议决议公告",
-        "date": "2026-10-13",
-        "time": "16:58",
-        "category": "董事会决议公告",
-        "codes": [
-          "002384"
-        ],
-        "names": [
-          "东山精密"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002384/AN202610121830365324.html"
-      },
-      {
-        "art_code": "AN202610121830364175",
-        "title": "沪电股份:关于与专业投资机构共同投资的进展公告",
-        "date": "2026-10-13",
-        "time": "16:43",
-        "category": "投资设立公司",
-        "codes": [
-          "002463"
-        ],
-        "names": [
-          "沪电股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002463/AN202610121830364175.html"
-      },
-      {
-        "art_code": "AN202610121830371546",
-        "title": "源杰科技:陕西源杰半导体科技股份有限公司2026年第三季度业绩预告的自愿性披露公告",
-        "date": "2026-10-13",
-        "time": "19:43",
-        "category": "业绩预告",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610121830371546.html"
-      }
-    ],
-    "reports": [
-      {
-        "code": "600176",
-        "name": "中国巨石",
-        "title": "三季度业绩大幅增长，电子布产品继续量价齐升，建议“买进”",
-        "org": "群益证券",
-        "rating": "",
-        "date": "2026-10-12",
-        "digest": ""
-      }
-    ]
-  },
-  {
     "date": "2026-10-13",
     "time": "09:00",
     "period": "早间",
@@ -15021,6 +14765,98 @@
     "time": "09:00",
     "period": "早间",
     "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-11-30",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [
+      {
+        "art_code": "AN202611301832222391",
+        "title": "华锐精密:关于筹划发行股份及支付现金购买资产并募集配套资金事项的停牌公告",
+        "date": "2026-11-30",
+        "time": "20:14",
+        "category": "停牌公告",
+        "codes": [
+          "688059"
+        ],
+        "names": [
+          "华锐精密"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688059/AN202611301832222391.html"
+      },
+      {
+        "art_code": "AN202611301832220527",
+        "title": "生益科技:生益科技股票交易异常波动公告",
+        "date": "2026-11-30",
+        "time": "19:09",
+        "category": "股票交易异常波动",
+        "codes": [
+          "600183"
+        ],
+        "names": [
+          "生益科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600183/AN202611301832220527.html"
+      },
+      {
+        "art_code": "AN202611301832220525",
+        "title": "生益科技:生益科技董事、高级管理人员薪酬管理制度(2026年11月修订)",
+        "date": "2026-11-30",
+        "time": "19:09",
+        "category": "管理办法/制度",
+        "codes": [
+          "600183"
+        ],
+        "names": [
+          "生益科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600183/AN202611301832220525.html"
+      },
+      {
+        "art_code": "AN202611301832213539",
+        "title": "德业股份:关于使用部分暂时闲置募集资金购买理财产品到期赎回的公告",
+        "date": "2026-11-30",
+        "time": "16:39",
+        "category": "投资理财",
+        "codes": [
+          "605117"
+        ],
+        "names": [
+          "德业股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/605117/AN202611301832213539.html"
+      },
+      {
+        "art_code": "AN202611301832210388",
+        "title": "智微智能:关于控股子公司变更注册地址并换发营业执照的公告",
+        "date": "2026-11-30",
+        "time": "15:50",
+        "category": "公司关联方基本资料变更",
+        "codes": [
+          "001339"
+        ],
+        "names": [
+          "智微智能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001339/AN202611301832210388.html"
+      },
+      {
+        "art_code": "AN202611301832214352",
+        "title": "震裕科技:关于签订募集资金三方监管协议的公告",
+        "date": "2026-11-30",
+        "time": "16:55",
+        "category": "签订协议,募集资金用途",
+        "codes": [
+          "300953"
+        ],
+        "names": [
+          "震裕科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300953/AN202611301832214352.html"
+      }
+    ],
     "reports": []
   }
 ]
