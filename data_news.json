@@ -1,331 +1,5 @@
 [
   {
-    "date": "2026-10-13",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [
-      {
-        "art_code": "AN202610131830415782",
-        "title": "中钨高新:公司2026年前三季度业绩预告",
-        "date": "2026-10-14",
-        "time": "19:47",
-        "category": "业绩预告",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610131830415782.html"
-      },
-      {
-        "art_code": "AN202610131830414972",
-        "title": "国恩股份:H股公告-董事会会议召开日期",
-        "date": "2026-10-14",
-        "time": "19:18",
-        "category": "其他",
-        "codes": [
-          "002768"
-        ],
-        "names": [
-          "国恩股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002768/AN202610131830414972.html"
-      },
-      {
-        "art_code": "AN202610131830413744",
-        "title": "源杰科技:北京市金杜律师事务所关于陕西源杰半导体科技股份有限公司2024年限制性股票激励计划授予价格及授予数量调整、预留授予部分第一个归属期符合归属条件及部分限制性股票作废事项的法律意见书",
-        "date": "2026-10-14",
-        "time": "18:36",
-        "category": "法律意见书",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610131830413744.html"
-      },
-      {
-        "art_code": "AN202610131830413747",
-        "title": "源杰科技:陕西源杰半导体科技股份有限公司董事会薪酬与考核委员会关于2024年限制性股票激励计划预留授予部分第一个归属期激励对象名单的核查意见",
-        "date": "2026-10-14",
-        "time": "18:36",
-        "category": "专项说明/独立意见,保荐/核查意见",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610131830413747.html"
-      },
-      {
-        "art_code": "AN202610131830413743",
-        "title": "源杰科技:陕西源杰半导体科技股份有限公司关于调整2024年限制性股票激励计划授予价格及授予数量的公告",
-        "date": "2026-10-14",
-        "time": "18:36",
-        "category": "股权激励行权价（数量）调整,股权激励进展公告",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610131830413743.html"
-      },
-      {
-        "art_code": "AN202610131830413742",
-        "title": "源杰科技:陕西源杰半导体科技股份有限公司关于作废2024年限制性股票激励计划部分限制性股票的公告",
-        "date": "2026-10-14",
-        "time": "18:36",
-        "category": "股权激励进展公告",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610131830413742.html"
-      },
-      {
-        "art_code": "AN202610131830413746",
-        "title": "源杰科技:陕西源杰半导体科技股份有限公司关于2024年限制性股票激励计划预留授予部分第一个归属期符合归属条件的公告",
-        "date": "2026-10-14",
-        "time": "18:36",
-        "category": "股权激励进展公告",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610131830413746.html"
-      },
-      {
-        "art_code": "AN202610131830413741",
-        "title": "源杰科技:陕西源杰半导体科技股份有限公司第二届董事会第三十三次会议决议公告",
-        "date": "2026-10-14",
-        "time": "18:36",
-        "category": "董事会决议公告",
-        "codes": [
-          "688498"
-        ],
-        "names": [
-          "源杰科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688498/AN202610131830413741.html"
-      },
-      {
-        "art_code": "AN202610131830410783",
-        "title": "鼎龙股份:关于控股股东部分股份质押及解除质押的公告",
-        "date": "2026-10-14",
-        "time": "17:33",
-        "category": "股份质押、冻结,其它",
-        "codes": [
-          "300054"
-        ],
-        "names": [
-          "鼎龙股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300054/AN202610131830410783.html"
-      },
-      {
-        "art_code": "AN202610131830408294",
-        "title": "利通电子:北京市天元律师事务所关于江苏利通电子股份有限公司2026年第三次临时股东会的法律意见",
-        "date": "2026-10-14",
-        "time": "16:47",
-        "category": "法律意见书",
-        "codes": [
-          "603629"
-        ],
-        "names": [
-          "利通电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603629/AN202610131830408294.html"
-      },
-      {
-        "art_code": "AN202610131830408295",
-        "title": "利通电子:利通电子2026年第三次临时股东会决议公告",
-        "date": "2026-10-14",
-        "time": "16:47",
-        "category": "股东大会决议公告,高管人员任职变动",
-        "codes": [
-          "603629"
-        ],
-        "names": [
-          "利通电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603629/AN202610131830408295.html"
-      },
-      {
-        "art_code": "AN202610131830403574",
-        "title": "德业股份:关于股票期权限制行权期间的提示性公告",
-        "date": "2026-10-14",
-        "time": "15:32",
-        "category": "股权激励进展公告",
-        "codes": [
-          "605117"
-        ],
-        "names": [
-          "德业股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/605117/AN202610131830403574.html"
-      },
-      {
-        "art_code": "AN202610131830415644",
-        "title": "星宸科技:关于与专业投资机构共同投资的公告",
-        "date": "2026-10-13",
-        "time": "19:43",
-        "category": "投资设立公司",
-        "codes": [
-          "301536"
-        ],
-        "names": [
-          "星宸科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/301536/AN202610131830415644.html"
-      },
-      {
-        "art_code": "AN202610131830415630",
-        "title": "星宸科技:2026年第二次临时股东会会议决议公告",
-        "date": "2026-10-13",
-        "time": "19:43",
-        "category": "分配方案决议公告,股东大会决议公告",
-        "codes": [
-          "301536"
-        ],
-        "names": [
-          "星宸科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/301536/AN202610131830415630.html"
-      },
-      {
-        "art_code": "AN202610131830415646",
-        "title": "星宸科技:北京市竞天公诚(深圳)律师事务所关于星宸科技股份有限公司2026年第二次临时股东会的法律意见书",
-        "date": "2026-10-13",
-        "time": "19:43",
-        "category": "法律意见书",
-        "codes": [
-          "301536"
-        ],
-        "names": [
-          "星宸科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/301536/AN202610131830415646.html"
-      },
-      {
-        "art_code": "AN202610131830415198",
-        "title": "三环集团:关于2026年A股员工持股计划开户完成的公告",
-        "date": "2026-10-13",
-        "time": "19:21",
-        "category": "员工持股计划",
-        "codes": [
-          "300408"
-        ],
-        "names": [
-          "三环集团"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300408/AN202610131830415198.html"
-      },
-      {
-        "art_code": "AN202610131830414940",
-        "title": "星宸科技:2026年前三季度业绩预告",
-        "date": "2026-10-13",
-        "time": "19:13",
-        "category": "业绩预告",
-        "codes": [
-          "301536"
-        ],
-        "names": [
-          "星宸科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/301536/AN202610131830414940.html"
-      },
-      {
-        "art_code": "AN202610131830410477",
-        "title": "江丰电子:关于完成工商变更登记并换发营业执照的公告",
-        "date": "2026-10-13",
-        "time": "17:23",
-        "category": "公司注册资本变更,公司章程修订",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610131830410477.html"
-      },
-      {
-        "art_code": "AN202610131830410474",
-        "title": "江丰电子:关于全资子公司与专业投资机构共同投资设立有限合伙企业暨关联交易的进展公告",
-        "date": "2026-10-13",
-        "time": "17:23",
-        "category": "关联交易",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610131830410474.html"
-      },
-      {
-        "art_code": "AN202610131830408986",
-        "title": "长芯博创:北京市中伦律师事务所关于长芯博创科技股份有限公司2026年第三次临时股东会的法律意见书",
-        "date": "2026-10-13",
-        "time": "17:03",
-        "category": "法律意见书",
-        "codes": [
-          "300548"
-        ],
-        "names": [
-          "长芯博创"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300548/AN202610131830408986.html"
-      },
-      {
-        "art_code": "AN202610131830408985",
-        "title": "长芯博创:长芯博创科技股份有限公司2026年第三次临时股东会决议公告",
-        "date": "2026-10-13",
-        "time": "17:03",
-        "category": "股东大会决议公告",
-        "codes": [
-          "300548"
-        ],
-        "names": [
-          "长芯博创"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300548/AN202610131830408985.html"
-      },
-      {
-        "art_code": "AN202610131830408987",
-        "title": "长芯博创:长芯博创科技股份有限公司关于2026年限制性股票激励计划内幕信息知情人买卖公司股票情况的自查报告",
-        "date": "2026-10-13",
-        "time": "17:03",
-        "category": "自查报告",
-        "codes": [
-          "300548"
-        ],
-        "names": [
-          "长芯博创"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300548/AN202610131830408987.html"
-      }
-    ],
-    "reports": [
-      {
-        "code": "300408",
-        "name": "三环集团",
-        "title": "垂直一体化电子陶瓷龙头，MLCC与SOFC共振成长",
-        "org": "东吴证券",
-        "rating": "",
-        "date": "2026-10-13",
-        "digest": ""
-      }
-    ]
-  },
-  {
     "date": "2026-10-14",
     "time": "09:00",
     "period": "早间",
@@ -14847,6 +14521,112 @@
     "time": "09:00",
     "period": "早间",
     "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-12-01",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [
+      {
+        "art_code": "AN202612011832266080",
+        "title": "德明利:董事会薪酬与考核委员会关于2025年股票期权激励计划首次授予股票期权第一个行权期行权条件成就事项的核查意见",
+        "date": "2026-12-01",
+        "time": "19:56",
+        "category": "专项说明/独立意见,保荐/核查意见",
+        "codes": [
+          "001309"
+        ],
+        "names": [
+          "德明利"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001309/AN202612011832266080.html"
+      },
+      {
+        "art_code": "AN202612011832266069",
+        "title": "德明利:华泰联合证券有限责任公司关于深圳市德明利技术股份有限公司2025年股票期权激励计划首次授予股票期权第一个行权期行权条件成就之独立财务顾问报告",
+        "date": "2026-12-01",
+        "time": "19:56",
+        "category": "保荐/核查意见",
+        "codes": [
+          "001309"
+        ],
+        "names": [
+          "德明利"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001309/AN202612011832266069.html"
+      },
+      {
+        "art_code": "AN202612011832262641",
+        "title": "中国铝业:中国铝业关于控股股东及其一致行动人增持股份的进展公告",
+        "date": "2026-12-01",
+        "time": "18:14",
+        "category": "股东/实际控制人股份增持",
+        "codes": [
+          "601600"
+        ],
+        "names": [
+          "中国铝业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/601600/AN202612011832262641.html"
+      },
+      {
+        "art_code": "AN202612011832262397",
+        "title": "金海通:天津金海通半导体设备股份有限公司股票交易异常波动公告",
+        "date": "2026-12-01",
+        "time": "18:06",
+        "category": "股票交易异常波动",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612011832262397.html"
+      },
+      {
+        "art_code": "AN202612011832259301",
+        "title": "紫金矿业:紫金矿业H股市场公告",
+        "date": "2026-12-01",
+        "time": "17:17",
+        "category": "其他",
+        "codes": [
+          "601899"
+        ],
+        "names": [
+          "紫金矿业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832259301.html"
+      },
+      {
+        "art_code": "AN202612011832255147",
+        "title": "株冶集团:株冶集团关于国有股权无偿划转暨间接控股股东变更的提示性公告",
+        "date": "2026-12-01",
+        "time": "16:11",
+        "category": "公司关联方基本资料变更,股权转让,股东/实际控制人变更",
+        "codes": [
+          "600961"
+        ],
+        "names": [
+          "株冶集团"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600961/AN202612011832255147.html"
+      },
+      {
+        "art_code": "AN202612011832254753",
+        "title": "中钨高新:关于中国五矿股份有限公司筹划本公司股份无偿划转的提示性公告",
+        "date": "2026-12-01",
+        "time": "16:03",
+        "category": "股权转让",
+        "codes": [
+          "000657"
+        ],
+        "names": [
+          "中钨高新"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/000657/AN202612011832254753.html"
+      }
+    ],
     "reports": []
   }
 ]
