@@ -11322,74 +11322,74 @@
     "date": "2026-12-01",
     "top10": [
       {
-        "name": "半导体设备ETF广发",
-        "code": "560780",
-        "pct": 4.17,
-        "amount": 60685.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "半导体设备ETF华夏",
-        "code": "562590",
-        "pct": 4.09,
-        "amount": 43688.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "半导体设备ETF易方达",
-        "code": "159558",
-        "pct": 4.02,
-        "amount": 186894.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "半导体设备ETF国泰",
-        "code": "159516",
-        "pct": 3.96,
-        "amount": 343689.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "地产ETF华宝",
-        "code": "159707",
-        "pct": 3.85,
-        "amount": 11202.0,
-        "category": "地产"
-      },
-      {
-        "name": "房地产ETF银华",
-        "code": "159768",
-        "pct": 3.02,
-        "amount": 4956.0,
-        "category": "地产"
-      },
-      {
         "name": "稀土ETF富国",
         "code": "159713",
-        "pct": 2.73,
-        "amount": 5010.0,
+        "pct": 5.97,
+        "amount": 16829.0,
         "category": "有色/资源"
       },
       {
         "name": "稀土ETF华泰柏瑞",
         "code": "516780",
-        "pct": 2.72,
-        "amount": 7355.0,
+        "pct": 5.89,
+        "amount": 25017.0,
         "category": "有色/资源"
       },
       {
         "name": "稀土ETF易方达",
         "code": "159715",
-        "pct": 2.4,
-        "amount": 3744.0,
+        "pct": 5.77,
+        "amount": 12818.0,
         "category": "有色/资源"
       },
       {
         "name": "稀土ETF嘉实",
         "code": "516150",
-        "pct": 2.29,
-        "amount": 13752.0,
+        "pct": 5.47,
+        "amount": 45617.0,
         "category": "有色/资源"
+      },
+      {
+        "name": "稀有金属ETF鹏华",
+        "code": "561250",
+        "pct": 3.93,
+        "amount": 163.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "地产ETF华宝",
+        "code": "159707",
+        "pct": 3.85,
+        "amount": 12982.0,
+        "category": "地产"
+      },
+      {
+        "name": "半导体设备ETF广发",
+        "code": "560780",
+        "pct": 3.68,
+        "amount": 69572.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "半导体设备ETF华夏",
+        "code": "562590",
+        "pct": 3.58,
+        "amount": 52990.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "稀有金属ETF广发",
+        "code": "159608",
+        "pct": 3.45,
+        "amount": 8972.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "半导体设备ETF易方达",
+        "code": "159558",
+        "pct": 3.33,
+        "amount": 232086.0,
+        "category": "芯片/半导体"
       }
     ]
   }
