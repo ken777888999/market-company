@@ -11399,71 +11399,71 @@
       {
         "name": "云计算50ETF新华",
         "code": "560660",
-        "pct": 6.4,
-        "amount": 1254.0,
-        "category": "云计算/大数据"
-      },
-      {
-        "name": "云计算50ETF东方红",
-        "code": "562110",
-        "pct": 6.12,
-        "amount": 388.0,
-        "category": "云计算/大数据"
-      },
-      {
-        "name": "大数据ETF华夏",
-        "code": "516000",
-        "pct": 5.85,
-        "amount": 3769.0,
+        "pct": 5.84,
+        "amount": 2079.0,
         "category": "云计算/大数据"
       },
       {
         "name": "计算机ETF南方",
         "code": "159586",
-        "pct": 5.61,
-        "amount": 4807.0,
+        "pct": 5.5,
+        "amount": 6228.0,
         "category": "计算机/信创"
       },
       {
-        "name": "云计算ETF易方达",
-        "code": "516510",
-        "pct": 5.52,
-        "amount": 14038.0,
+        "name": "大数据ETF华宝",
+        "code": "516700",
+        "pct": 5.37,
+        "amount": 1526.0,
         "category": "云计算/大数据"
       },
       {
         "name": "信息安全ETF易方达",
         "code": "562920",
         "pct": 5.34,
-        "amount": 987.0,
+        "amount": 1150.0,
         "category": null
       },
       {
-        "name": "云计算ETF招商",
-        "code": "159890",
-        "pct": 5.29,
-        "amount": 2391.0,
-        "category": "云计算/大数据"
+        "name": "信息安全ETF嘉实",
+        "code": "159613",
+        "pct": 5.26,
+        "amount": 1830.0,
+        "category": null
       },
       {
-        "name": "大数据ETF华宝",
-        "code": "516700",
-        "pct": 5.24,
-        "amount": 1281.0,
-        "category": "云计算/大数据"
-      },
-      {
-        "name": "云计算ETF华夏",
-        "code": "516630",
-        "pct": 5.2,
-        "amount": 4471.0,
+        "name": "大数据ETF华夏",
+        "code": "516000",
+        "pct": 5.22,
+        "amount": 5265.0,
         "category": "云计算/大数据"
       },
       {
         "name": "大数据ETF富国",
         "code": "515400",
         "pct": 5.19,
-        "amount": 8908.0,
+        "amount": 10819.0,
+        "category": "云计算/大数据"
+      },
+      {
+        "name": "云计算50ETF东方红",
+        "code": "562110",
+        "pct": 5.18,
+        "amount": 1098.0,
+        "category": "云计算/大数据"
+      },
+      {
+        "name": "云计算ETF易方达",
+        "code": "516510",
+        "pct": 5.09,
+        "amount": 20686.0,
+        "category": "云计算/大数据"
+      },
+      {
+        "name": "云计算ETF招商",
+        "code": "159890",
+        "pct": 4.87,
+        "amount": 3314.0,
         "category": "云计算/大数据"
       }
     ]
