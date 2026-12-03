@@ -11467,5 +11467,80 @@
         "category": "云计算/大数据"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "top10": [
+      {
+        "name": "纳指生物科技ETF汇添富",
+        "code": "513290",
+        "pct": 3.81,
+        "amount": 24639.0,
+        "category": "医药"
+      },
+      {
+        "name": "标普生物科技ETF嘉实",
+        "code": "159502",
+        "pct": 3.54,
+        "amount": 16191.0,
+        "category": "医药"
+      },
+      {
+        "name": "科创新材料ETF南方",
+        "code": "588160",
+        "pct": 3.14,
+        "amount": 9227.0,
+        "category": "科创板"
+      },
+      {
+        "name": "科创新材料ETF博时",
+        "code": "588010",
+        "pct": 2.86,
+        "amount": 5441.0,
+        "category": "科创板"
+      },
+      {
+        "name": "港股通创新药ETF汇添富",
+        "code": "159570",
+        "pct": 2.08,
+        "amount": 100206.0,
+        "category": "医药"
+      },
+      {
+        "name": "中证2000增强ETF海富通",
+        "code": "159553",
+        "pct": 2.01,
+        "amount": 64.0,
+        "category": "中证2000"
+      },
+      {
+        "name": "港股创新药ETF银华",
+        "code": "159567",
+        "pct": 2.0,
+        "amount": 63862.0,
+        "category": "医药"
+      },
+      {
+        "name": "恒生医药ETF华夏",
+        "code": "159892",
+        "pct": 1.9,
+        "amount": 31524.0,
+        "category": "医药"
+      },
+      {
+        "name": "化工ETF华泰柏瑞",
+        "code": "561620",
+        "pct": 1.79,
+        "amount": 431.0,
+        "category": "化工"
+      },
+      {
+        "name": "港股通创新药医疗ETF富国",
+        "code": "159506",
+        "pct": 1.79,
+        "amount": 20747.0,
+        "category": "医药"
+      }
+    ]
   }
 ]
