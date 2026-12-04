@@ -11542,5 +11542,80 @@
         "category": "医药"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "top10": [
+      {
+        "name": "酒ETF鹏华",
+        "code": "512690",
+        "pct": 2.46,
+        "amount": 45681.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "中韩半导体ETF华泰柏瑞",
+        "code": "513310",
+        "pct": 1.96,
+        "amount": 946877.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "信息安全ETF易方达",
+        "code": "562920",
+        "pct": 1.92,
+        "amount": 4717.0,
+        "category": null
+      },
+      {
+        "name": "物联网ETF华夏",
+        "code": "516260",
+        "pct": 1.87,
+        "amount": 59.0,
+        "category": null
+      },
+      {
+        "name": "物联网ETF招商",
+        "code": "159701",
+        "pct": 1.82,
+        "amount": 81.0,
+        "category": null
+      },
+      {
+        "name": "创新100ETF申万菱信",
+        "code": "515200",
+        "pct": 1.77,
+        "amount": 107.0,
+        "category": null
+      },
+      {
+        "name": "消费ETF华夏",
+        "code": "510630",
+        "pct": 1.76,
+        "amount": 1476.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF银华",
+        "code": "159862",
+        "pct": 1.75,
+        "amount": 158.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "芯片ETF汇添富",
+        "code": "516920",
+        "pct": 1.74,
+        "amount": 1407.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "科创成长ETF万家",
+        "code": "588070",
+        "pct": 1.7,
+        "amount": 548.0,
+        "category": "科创板"
+      }
+    ]
   }
 ]
