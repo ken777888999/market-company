@@ -11549,72 +11549,72 @@
       {
         "name": "酒ETF鹏华",
         "code": "512690",
-        "pct": 2.46,
-        "amount": 45681.0,
+        "pct": 2.01,
+        "amount": 65585.0,
         "category": "消费/白酒"
       },
       {
-        "name": "中韩半导体ETF华泰柏瑞",
-        "code": "513310",
-        "pct": 1.96,
-        "amount": 946877.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "信息安全ETF易方达",
-        "code": "562920",
-        "pct": 1.92,
-        "amount": 4717.0,
-        "category": null
-      },
-      {
-        "name": "物联网ETF华夏",
-        "code": "516260",
-        "pct": 1.87,
-        "amount": 59.0,
-        "category": null
-      },
-      {
-        "name": "物联网ETF招商",
-        "code": "159701",
-        "pct": 1.82,
-        "amount": 81.0,
-        "category": null
-      },
-      {
-        "name": "创新100ETF申万菱信",
-        "code": "515200",
-        "pct": 1.77,
-        "amount": 107.0,
-        "category": null
+        "name": "科创50增强ETF南方",
+        "code": "588370",
+        "pct": 1.64,
+        "amount": 1627.0,
+        "category": "科创50"
       },
       {
         "name": "消费ETF华夏",
         "code": "510630",
-        "pct": 1.76,
-        "amount": 1476.0,
+        "pct": 1.41,
+        "amount": 2814.0,
         "category": "消费/白酒"
       },
       {
-        "name": "食品饮料ETF银华",
-        "code": "159862",
-        "pct": 1.75,
-        "amount": 158.0,
+        "name": "信息安全ETF易方达",
+        "code": "562920",
+        "pct": 1.24,
+        "amount": 5938.0,
+        "category": null
+      },
+      {
+        "name": "食品饮料ETF华夏",
+        "code": "515170",
+        "pct": 1.22,
+        "amount": 7242.0,
         "category": "消费/白酒"
       },
       {
-        "name": "芯片ETF汇添富",
-        "code": "516920",
-        "pct": 1.74,
-        "amount": 1407.0,
-        "category": "芯片/半导体"
+        "name": "消费50ETF富国",
+        "code": "515650",
+        "pct": 1.22,
+        "amount": 4833.0,
+        "category": "消费/白酒"
       },
       {
-        "name": "科创成长ETF万家",
-        "code": "588070",
-        "pct": 1.7,
-        "amount": 548.0,
-        "category": "科创板"
+        "name": "食品饮料ETF招商",
+        "code": "159843",
+        "pct": 1.22,
+        "amount": 632.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费ETF嘉实",
+        "code": "512600",
+        "pct": 1.16,
+        "amount": 631.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF华安",
+        "code": "516900",
+        "pct": 1.15,
+        "amount": 279.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费50ETF国联安",
+        "code": "159670",
+        "pct": 1.08,
+        "amount": 308.0,
+        "category": "消费/白酒"
       }
     ]
   }
