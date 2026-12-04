@@ -11549,71 +11549,71 @@
       {
         "name": "酒ETF鹏华",
         "code": "512690",
-        "pct": 2.01,
-        "amount": 65585.0,
+        "pct": 2.23,
+        "amount": 74039.0,
         "category": "消费/白酒"
-      },
-      {
-        "name": "科创50增强ETF南方",
-        "code": "588370",
-        "pct": 1.64,
-        "amount": 1627.0,
-        "category": "科创50"
       },
       {
         "name": "消费ETF华夏",
         "code": "510630",
-        "pct": 1.41,
-        "amount": 2814.0,
-        "category": "消费/白酒"
-      },
-      {
-        "name": "信息安全ETF易方达",
-        "code": "562920",
-        "pct": 1.24,
-        "amount": 5938.0,
-        "category": null
-      },
-      {
-        "name": "食品饮料ETF华夏",
-        "code": "515170",
-        "pct": 1.22,
-        "amount": 7242.0,
+        "pct": 1.88,
+        "amount": 4064.0,
         "category": "消费/白酒"
       },
       {
         "name": "消费50ETF富国",
         "code": "515650",
-        "pct": 1.22,
-        "amount": 4833.0,
-        "category": "消费/白酒"
-      },
-      {
-        "name": "食品饮料ETF招商",
-        "code": "159843",
-        "pct": 1.22,
-        "amount": 632.0,
-        "category": "消费/白酒"
-      },
-      {
-        "name": "消费ETF嘉实",
-        "code": "512600",
-        "pct": 1.16,
-        "amount": 631.0,
-        "category": "消费/白酒"
-      },
-      {
-        "name": "食品饮料ETF华安",
-        "code": "516900",
-        "pct": 1.15,
-        "amount": 279.0,
+        "pct": 1.83,
+        "amount": 6419.0,
         "category": "消费/白酒"
       },
       {
         "name": "消费50ETF国联安",
         "code": "159670",
-        "pct": 1.08,
-        "amount": 308.0,
+        "pct": 1.83,
+        "amount": 484.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费ETF易方达",
+        "code": "159798",
+        "pct": 1.73,
+        "amount": 604.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF银华",
+        "code": "159862",
+        "pct": 1.57,
+        "amount": 413.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费ETF汇添富",
+        "code": "159928",
+        "pct": 1.56,
+        "amount": 26617.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费ETF嘉实",
+        "code": "512600",
+        "pct": 1.49,
+        "amount": 801.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费ETF南方",
+        "code": "159689",
+        "pct": 1.49,
+        "amount": 203.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费龙头ETF工银",
+        "code": "159520",
+        "pct": 1.44,
+        "amount": 274.0,
         "category": "消费/白酒"
       }
     ]
