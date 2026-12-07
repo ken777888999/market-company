@@ -1,23 +1,6 @@
 [
   {
     "date": "2026-10-19",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [],
-    "reports": [
-      {
-        "code": "605117",
-        "name": "德业股份",
-        "title": "2026Q3业绩延续高增，户储及工商储业务拉动业绩增长",
-        "org": "国信证券",
-        "rating": "",
-        "date": "2026-10-18",
-        "digest": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-10-19",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -12736,6 +12719,13 @@
     "date": "2026-12-06",
     "time": "21:00",
     "period": "晚间",
+    "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-12-07",
+    "time": "09:00",
+    "period": "早间",
     "announcements": [],
     "reports": []
   }
