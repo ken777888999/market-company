@@ -11622,74 +11622,74 @@
     "date": "2026-12-07",
     "top10": [
       {
-        "name": "黄金ETF前海开源",
-        "code": "159812",
-        "pct": 3.42,
-        "amount": 4946.0,
-        "category": "有色/资源"
+        "name": "食品饮料ETF华宝",
+        "code": "515710",
+        "pct": 3.38,
+        "amount": 5030.0,
+        "category": "消费/白酒"
       },
       {
-        "name": "金ETF南方",
-        "code": "159834",
-        "pct": 3.41,
-        "amount": 22711.0,
-        "category": null
+        "name": "酒ETF鹏华",
+        "code": "512690",
+        "pct": 3.27,
+        "amount": 102242.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF华安",
+        "code": "516900",
+        "pct": 3.2,
+        "amount": 1034.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF华夏",
+        "code": "515170",
+        "pct": 3.01,
+        "amount": 17714.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "消费ETF华夏",
+        "code": "510630",
+        "pct": 3.0,
+        "amount": 6369.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "黄金ETF前海开源",
+        "code": "159812",
+        "pct": 2.99,
+        "amount": 6569.0,
+        "category": "有色/资源"
       },
       {
         "name": "金ETF嘉实",
         "code": "159831",
-        "pct": 3.4,
-        "amount": 9737.0,
+        "pct": 2.93,
+        "amount": 11738.0,
         "category": null
       },
       {
-        "name": "上海金ETF建信",
-        "code": "518860",
-        "pct": 3.39,
-        "amount": 8463.0,
+        "name": "金ETF南方",
+        "code": "159834",
+        "pct": 2.92,
+        "amount": 26895.0,
         "category": null
       },
       {
-        "name": "黄金ETF易方达",
-        "code": "159934",
-        "pct": 3.39,
-        "amount": 73067.0,
-        "category": "有色/资源"
+        "name": "食品饮料ETF招商",
+        "code": "159843",
+        "pct": 2.92,
+        "amount": 1200.0,
+        "category": "消费/白酒"
       },
       {
-        "name": "黄金ETF华夏",
-        "code": "518850",
-        "pct": 3.38,
-        "amount": 49038.0,
-        "category": "有色/资源"
-      },
-      {
-        "name": "黄金ETF华安",
-        "code": "518880",
-        "pct": 3.37,
-        "amount": 282478.0,
-        "category": "有色/资源"
-      },
-      {
-        "name": "黄金ETF博时",
-        "code": "159937",
-        "pct": 3.37,
-        "amount": 61599.0,
-        "category": "有色/资源"
-      },
-      {
-        "name": "黄金ETF国泰",
-        "code": "518800",
-        "pct": 3.36,
-        "amount": 62231.0,
-        "category": "有色/资源"
-      },
-      {
-        "name": "金ETF天弘",
-        "code": "159830",
-        "pct": 3.36,
-        "amount": 9545.0,
-        "category": null
+        "name": "食品饮料ETF银华",
+        "code": "159862",
+        "pct": 2.92,
+        "amount": 1047.0,
+        "category": "消费/白酒"
       }
     ]
   }
