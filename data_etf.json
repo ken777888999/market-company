@@ -11622,73 +11622,73 @@
     "date": "2026-12-07",
     "top10": [
       {
-        "name": "食品饮料ETF华宝",
-        "code": "515710",
-        "pct": 3.38,
-        "amount": 5030.0,
+        "name": "酒ETF鹏华",
+        "code": "512690",
+        "pct": 4.14,
+        "amount": 136059.0,
         "category": "消费/白酒"
       },
       {
-        "name": "酒ETF鹏华",
-        "code": "512690",
-        "pct": 3.27,
-        "amount": 102242.0,
+        "name": "地产ETF华宝",
+        "code": "159707",
+        "pct": 4.13,
+        "amount": 13267.0,
+        "category": "地产"
+      },
+      {
+        "name": "房地产ETF银华",
+        "code": "159768",
+        "pct": 3.83,
+        "amount": 4974.0,
+        "category": "地产"
+      },
+      {
+        "name": "建材ETF富国",
+        "code": "516750",
+        "pct": 3.82,
+        "amount": 666.0,
+        "category": "基建/建材"
+      },
+      {
+        "name": "消费ETF华夏",
+        "code": "510630",
+        "pct": 3.8,
+        "amount": 7419.0,
         "category": "消费/白酒"
       },
       {
         "name": "食品饮料ETF华安",
         "code": "516900",
-        "pct": 3.2,
-        "amount": 1034.0,
+        "pct": 3.77,
+        "amount": 1344.0,
         "category": "消费/白酒"
       },
       {
         "name": "食品饮料ETF华夏",
         "code": "515170",
-        "pct": 3.01,
-        "amount": 17714.0,
+        "pct": 3.61,
+        "amount": 22667.0,
         "category": "消费/白酒"
       },
       {
-        "name": "消费ETF华夏",
-        "code": "510630",
-        "pct": 3.0,
-        "amount": 6369.0,
-        "category": "消费/白酒"
-      },
-      {
-        "name": "黄金ETF前海开源",
-        "code": "159812",
-        "pct": 2.99,
-        "amount": 6569.0,
-        "category": "有色/资源"
-      },
-      {
-        "name": "金ETF嘉实",
-        "code": "159831",
-        "pct": 2.93,
-        "amount": 11738.0,
-        "category": null
-      },
-      {
-        "name": "金ETF南方",
-        "code": "159834",
-        "pct": 2.92,
-        "amount": 26895.0,
-        "category": null
-      },
-      {
-        "name": "食品饮料ETF招商",
-        "code": "159843",
-        "pct": 2.92,
-        "amount": 1200.0,
+        "name": "食品饮料ETF华宝",
+        "code": "515710",
+        "pct": 3.57,
+        "amount": 6169.0,
         "category": "消费/白酒"
       },
       {
         "name": "食品饮料ETF银华",
         "code": "159862",
-        "pct": 2.92,
-        "amount": 1047.0,
+        "pct": 3.44,
+        "amount": 1304.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF天弘",
+        "code": "159736",
+        "pct": 3.43,
+        "amount": 4312.0,
         "category": "消费/白酒"
       }
     ]
