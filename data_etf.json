@@ -11617,5 +11617,80 @@
         "category": "消费/白酒"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "top10": [
+      {
+        "name": "黄金股ETF永赢",
+        "code": "517520",
+        "pct": 3.65,
+        "amount": 23803.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "黄金ETF前海开源",
+        "code": "159812",
+        "pct": 3.52,
+        "amount": 2856.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "黄金股ETF华夏",
+        "code": "159562",
+        "pct": 3.46,
+        "amount": 8855.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "黄金股ETF国泰",
+        "code": "517400",
+        "pct": 3.45,
+        "amount": 3176.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "金ETF南方",
+        "code": "159834",
+        "pct": 3.4,
+        "amount": 13884.0,
+        "category": null
+      },
+      {
+        "name": "黄金ETF易方达",
+        "code": "159934",
+        "pct": 3.4,
+        "amount": 48720.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "金ETF广发",
+        "code": "518600",
+        "pct": 3.37,
+        "amount": 18513.0,
+        "category": null
+      },
+      {
+        "name": "黄金ETF华夏",
+        "code": "518850",
+        "pct": 3.37,
+        "amount": 35253.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "黄金ETF博时",
+        "code": "159937",
+        "pct": 3.37,
+        "amount": 36006.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "金ETF天弘",
+        "code": "159830",
+        "pct": 3.36,
+        "amount": 5080.0,
+        "category": null
+      }
+    ]
   }
 ]
