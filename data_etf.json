@@ -11692,5 +11692,80 @@
         "category": "消费/白酒"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "top10": [
+      {
+        "name": "黄金股ETF永赢",
+        "code": "517520",
+        "pct": 4.12,
+        "amount": 33358.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "黄金股ETF国泰",
+        "code": "517400",
+        "pct": 4.02,
+        "amount": 3937.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "黄金股ETF华夏",
+        "code": "159562",
+        "pct": 3.72,
+        "amount": 9868.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "科创新材料ETF南方",
+        "code": "588160",
+        "pct": 3.06,
+        "amount": 14415.0,
+        "category": "科创板"
+      },
+      {
+        "name": "通用航空ETF华泰柏瑞",
+        "code": "563320",
+        "pct": 2.79,
+        "amount": 392.0,
+        "category": "军工/航空航天"
+      },
+      {
+        "name": "航空航天ETF华泰柏瑞",
+        "code": "563380",
+        "pct": 2.74,
+        "amount": 1288.0,
+        "category": "军工/航空航天"
+      },
+      {
+        "name": "科创新材料ETF博时",
+        "code": "588010",
+        "pct": 2.74,
+        "amount": 5394.0,
+        "category": "科创板"
+      },
+      {
+        "name": "有色金属ETF国泰",
+        "code": "159881",
+        "pct": 2.57,
+        "amount": 597.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "有色矿业ETF招商",
+        "code": "159690",
+        "pct": 2.56,
+        "amount": 1373.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "工业有色ETF浦银",
+        "code": "515540",
+        "pct": 2.54,
+        "amount": 60.0,
+        "category": "有色/资源"
+      }
+    ]
   }
 ]
