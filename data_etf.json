@@ -11697,74 +11697,74 @@
     "date": "2026-12-08",
     "top10": [
       {
-        "name": "科创新材料ETF南方",
-        "code": "588160",
-        "pct": 5.1,
-        "amount": 31074.0,
-        "category": "科创板"
-      },
-      {
         "name": "卫星ETF鹏华",
         "code": "563790",
-        "pct": 5.04,
-        "amount": 3497.0,
+        "pct": 6.61,
+        "amount": 5156.0,
         "category": "军工/航空航天"
       },
       {
         "name": "卫星ETF广发",
         "code": "512630",
-        "pct": 4.96,
-        "amount": 8952.0,
+        "pct": 6.38,
+        "amount": 11222.0,
         "category": "军工/航空航天"
       },
       {
-        "name": "通用航空ETF华泰柏瑞",
-        "code": "563320",
-        "pct": 4.85,
-        "amount": 747.0,
+        "name": "卫星ETF富国",
+        "code": "563230",
+        "pct": 6.31,
+        "amount": 20480.0,
+        "category": "军工/航空航天"
+      },
+      {
+        "name": "科创新材料ETF南方",
+        "code": "588160",
+        "pct": 6.24,
+        "amount": 36149.0,
+        "category": "科创板"
+      },
+      {
+        "name": "卫星ETF平安",
+        "code": "562420",
+        "pct": 6.2,
+        "amount": 1181.0,
         "category": "军工/航空航天"
       },
       {
         "name": "卫星ETF易方达",
         "code": "563530",
-        "pct": 4.85,
-        "amount": 8194.0,
+        "pct": 6.15,
+        "amount": 10557.0,
         "category": "军工/航空航天"
       },
       {
         "name": "科创新材料ETF博时",
         "code": "588010",
-        "pct": 4.82,
-        "amount": 9473.0,
+        "pct": 5.87,
+        "amount": 10697.0,
         "category": "科创板"
       },
       {
-        "name": "卫星ETF富国",
-        "code": "563230",
-        "pct": 4.76,
-        "amount": 15048.0,
+        "name": "通用航空ETF华泰柏瑞",
+        "code": "563320",
+        "pct": 5.59,
+        "amount": 1024.0,
         "category": "军工/航空航天"
       },
       {
-        "name": "卫星ETF平安",
-        "code": "562420",
-        "pct": 4.74,
-        "amount": 889.0,
+        "name": "通用航空ETF鹏华",
+        "code": "563870",
+        "pct": 5.41,
+        "amount": 96.0,
         "category": "军工/航空航天"
       },
       {
         "name": "通用航空ETF平安",
         "code": "561660",
-        "pct": 4.65,
-        "amount": 290.0,
+        "pct": 5.35,
+        "amount": 347.0,
         "category": "军工/航空航天"
-      },
-      {
-        "name": "黄金股ETF永赢",
-        "code": "517520",
-        "pct": 4.63,
-        "amount": 51598.0,
-        "category": "有色/资源"
       }
     ]
   }
