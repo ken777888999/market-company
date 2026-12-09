@@ -11774,71 +11774,71 @@
       {
         "name": "信息安全ETF嘉实",
         "code": "159613",
-        "pct": 2.41,
-        "amount": 4450.0,
+        "pct": 2.05,
+        "amount": 5850.0,
         "category": null
       },
       {
         "name": "信息安全ETF易方达",
         "code": "562920",
-        "pct": 2.38,
-        "amount": 2706.0,
+        "pct": 2.04,
+        "amount": 4394.0,
         "category": null
-      },
-      {
-        "name": "科创信息ETF华安",
-        "code": "588260",
-        "pct": 1.71,
-        "amount": 681.0,
-        "category": "科创板"
       },
       {
         "name": "科创信息ETF嘉实",
         "code": "588100",
-        "pct": 1.7,
-        "amount": 1603.0,
+        "pct": 1.56,
+        "amount": 2486.0,
         "category": "科创板"
       },
       {
-        "name": "信创ETF汇添富",
-        "code": "560850",
-        "pct": 1.69,
-        "amount": 484.0,
-        "category": "计算机/信创"
+        "name": "科创信息ETF华安",
+        "code": "588260",
+        "pct": 1.47,
+        "amount": 950.0,
+        "category": "科创板"
       },
       {
-        "name": "信创ETF华夏",
-        "code": "562570",
-        "pct": 1.58,
-        "amount": 1255.0,
-        "category": "计算机/信创"
+        "name": "能源化工ETF建信",
+        "code": "159981",
+        "pct": 1.17,
+        "amount": 63075.0,
+        "category": "煤炭/能源"
       },
       {
-        "name": "科创50ETF南方",
-        "code": "588150",
-        "pct": 1.44,
-        "amount": 4534.0,
-        "category": "科创50"
+        "name": "石油ETF国泰",
+        "code": "561360",
+        "pct": 1.15,
+        "amount": 3313.0,
+        "category": null
       },
       {
-        "name": "大数据ETF富国",
-        "code": "515400",
-        "pct": 1.43,
-        "amount": 6087.0,
-        "category": "云计算/大数据"
+        "name": "油气ETF银华",
+        "code": "563150",
+        "pct": 1.15,
+        "amount": 372.0,
+        "category": null
       },
       {
         "name": "信创ETF华宝",
         "code": "562030",
-        "pct": 1.36,
-        "amount": 311.0,
+        "pct": 1.13,
+        "amount": 354.0,
         "category": "计算机/信创"
       },
       {
         "name": "科创50ETF国联安",
         "code": "588180",
-        "pct": 1.35,
-        "amount": 4964.0,
+        "pct": 1.12,
+        "amount": 6405.0,
+        "category": "科创50"
+      },
+      {
+        "name": "科创50ETF华安",
+        "code": "588280",
+        "pct": 1.12,
+        "amount": 4905.0,
         "category": "科创50"
       }
     ]
