@@ -1,195 +1,5 @@
 [
   {
-    "date": "2026-10-22",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [
-      {
-        "art_code": "AN202610221830806850",
-        "title": "紫金矿业:紫金矿业集团股份有限公司关于协议受让赤峰吉隆黄金矿业集团股份有限公司A股及认购其定向增发H股完成交割的公告",
-        "date": "2026-10-23",
-        "time": "18:27",
-        "category": "股权转让,其他",
-        "codes": [
-          "601899"
-        ],
-        "names": [
-          "紫金矿业"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/601899/AN202610221830806850.html"
-      },
-      {
-        "art_code": "AN202610221830806302",
-        "title": "中钨高新:中钨高新材料股份有限公司章程(修订后)",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "公司章程修订",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806302.html"
-      },
-      {
-        "art_code": "AN202610221830806295",
-        "title": "中钨高新:第十一届董事会第十六次会议决议公告",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "董事会决议公告",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806295.html"
-      },
-      {
-        "art_code": "AN202610221830806294",
-        "title": "中钨高新:关于2026年第三季度计提资产减值准备的公告",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "其他",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806294.html"
-      },
-      {
-        "art_code": "AN202610221830806299",
-        "title": "中钨高新:关于召开2026年第三次临时股东会的通知",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "召开股东大会通知",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806299.html"
-      },
-      {
-        "art_code": "AN202610221830806289",
-        "title": "中钨高新:2026年三季度报告",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "三季度报告全文",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806289.html"
-      },
-      {
-        "art_code": "AN202610221830806304",
-        "title": "中钨高新:关于株硬公司PCB钻针棒提质增效项目的公告",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "其他",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806304.html"
-      },
-      {
-        "art_code": "AN202610221830806290",
-        "title": "中钨高新:关于变更注册资本及修订《公司章程》的公告",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "公司注册资本变更,公司章程修订",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806290.html"
-      },
-      {
-        "art_code": "AN202610221830806292",
-        "title": "中钨高新:中钨高新材料股份有限公司董事、高级管理人员薪酬管理制度(修订后)",
-        "date": "2026-10-23",
-        "time": "18:15",
-        "category": "管理办法/制度",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202610221830806292.html"
-      },
-      {
-        "art_code": "AN202610221830806210",
-        "title": "赛分科技:苏州赛分科技股份有限公司关于持股5%以上股东减持计划期限届满暨减持股份结果公告",
-        "date": "2026-10-23",
-        "time": "18:11",
-        "category": "股东/实际控制人股份减持",
-        "codes": [
-          "688758"
-        ],
-        "names": [
-          "赛分科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688758/AN202610221830806210.html"
-      },
-      {
-        "art_code": "AN202610221830800613",
-        "title": "兆易创新:H股公告-翌日披露报表",
-        "date": "2026-10-23",
-        "time": "16:45",
-        "category": "其他",
-        "codes": [
-          "603986"
-        ],
-        "names": [
-          "兆易创新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603986/AN202610221830800613.html"
-      },
-      {
-        "art_code": "AN202610221830796430",
-        "title": "德业股份:关于全资子公司竞得土地使用权暨对外投资进展的公告",
-        "date": "2026-10-23",
-        "time": "15:32",
-        "category": "对外项目投资",
-        "codes": [
-          "605117"
-        ],
-        "names": [
-          "德业股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/605117/AN202610221830796430.html"
-      },
-      {
-        "art_code": "AN202610221830809722",
-        "title": "天孚通信:2026年10月22日天孚通信投资者关系活动记录表",
-        "date": "2026-10-22",
-        "time": "20:43",
-        "category": "调研活动",
-        "codes": [
-          "300394"
-        ],
-        "names": [
-          "天孚通信"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300394/AN202610221830809722.html"
-      }
-    ],
-    "reports": []
-  },
-  {
     "date": "2026-10-23",
     "time": "09:00",
     "period": "早间",
@@ -12549,5 +12359,27 @@
         "infoCode": "AP202612091832533581"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [
+      {
+        "art_code": "AN202612101832576487",
+        "title": "长川科技:杭州长川科技股份有限公司关于开立募集资金现金管理专用结算账户并签署募集资金三方监管协议的公告",
+        "date": "2026-12-10",
+        "time": "16:17",
+        "category": "签订协议,投资理财",
+        "codes": [
+          "300604"
+        ],
+        "names": [
+          "长川科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300604/AN202612101832576487.html"
+      }
+    ],
+    "reports": []
   }
 ]
