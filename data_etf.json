@@ -11847,74 +11847,74 @@
     "date": "2026-12-10",
     "top10": [
       {
-        "name": "半导体设备ETF国泰",
-        "code": "159516",
-        "pct": 8.12,
-        "amount": 456962.0,
-        "category": "芯片/半导体"
+        "name": "旅游ETF华夏",
+        "code": "562510",
+        "pct": 4.41,
+        "amount": 6694.0,
+        "category": "旅游/交运"
       },
       {
-        "name": "科创半导体ETF华夏",
-        "code": "588170",
-        "pct": 8.0,
-        "amount": 1709236.0,
-        "category": "芯片/半导体"
+        "name": "旅游ETF富国",
+        "code": "159766",
+        "pct": 4.11,
+        "amount": 24322.0,
+        "category": "旅游/交运"
       },
       {
-        "name": "半导体设备ETF易方达",
-        "code": "159558",
-        "pct": 7.91,
-        "amount": 178091.0,
-        "category": "芯片/半导体"
-      },
-      {
-        "name": "半导体设备ETF广发",
-        "code": "560780",
-        "pct": 7.85,
-        "amount": 62062.0,
+        "name": "中韩半导体ETF华泰柏瑞",
+        "code": "513310",
+        "pct": 4.05,
+        "amount": 3774304.0,
         "category": "芯片/半导体"
       },
       {
         "name": "半导体设备ETF华夏",
         "code": "562590",
-        "pct": 7.82,
-        "amount": 49308.0,
+        "pct": 4.03,
+        "amount": 62579.0,
         "category": "芯片/半导体"
       },
       {
-        "name": "半导体ETF博时",
-        "code": "159582",
-        "pct": 7.76,
-        "amount": 14341.0,
+        "name": "半导体设备ETF广发",
+        "code": "560780",
+        "pct": 3.98,
+        "amount": 76373.0,
         "category": "芯片/半导体"
       },
       {
-        "name": "半导体设备ETF招商",
-        "code": "561980",
-        "pct": 6.88,
-        "amount": 41627.0,
+        "name": "半导体设备ETF国泰",
+        "code": "159516",
+        "pct": 3.97,
+        "amount": 571037.0,
         "category": "芯片/半导体"
       },
       {
-        "name": "中韩半导体ETF华泰柏瑞",
-        "code": "513310",
-        "pct": 6.11,
-        "amount": 2769299.0,
+        "name": "半导体设备ETF易方达",
+        "code": "159558",
+        "pct": 3.96,
+        "amount": 226219.0,
         "category": "芯片/半导体"
       },
       {
-        "name": "半导体龙头ETF工银",
-        "code": "159665",
-        "pct": 5.39,
-        "amount": 4794.0,
+        "name": "科创半导体ETF华夏",
+        "code": "588170",
+        "pct": 3.94,
+        "amount": 2231095.0,
         "category": "芯片/半导体"
       },
       {
-        "name": "芯片ETF华夏",
-        "code": "159995",
-        "pct": 5.34,
-        "amount": 68814.0,
-        "category": "芯片/半导体"
+        "name": "地产ETF华宝",
+        "code": "159707",
+        "pct": 3.52,
+        "amount": 8337.0,
+        "category": "地产"
+      },
+      {
+        "name": "房地产ETF银华",
+        "code": "159768",
+        "pct": 3.43,
+        "amount": 3957.0,
+        "category": "地产"
       }
     ]
   }
