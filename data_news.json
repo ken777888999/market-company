@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-22",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [],
-    "reports": []
-  },
-  {
-    "date": "2026-10-22",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -12538,5 +12531,23 @@
       }
     ],
     "reports": []
+  },
+  {
+    "date": "2026-12-10",
+    "time": "09:00",
+    "period": "早间",
+    "announcements": [],
+    "reports": [
+      {
+        "code": "605117",
+        "name": "德业股份",
+        "title": "户储优势持续巩固，多元市场与新品类打开成长空间",
+        "org": "中邮证券",
+        "rating": "",
+        "date": "2026-12-09",
+        "digest": "",
+        "infoCode": "AP202612091832533581"
+      }
+    ]
   }
 ]
