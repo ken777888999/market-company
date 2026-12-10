@@ -11842,5 +11842,80 @@
         "category": "科创50"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "top10": [
+      {
+        "name": "旅游ETF华夏",
+        "code": "562510",
+        "pct": 4.23,
+        "amount": 4432.0,
+        "category": "旅游/交运"
+      },
+      {
+        "name": "旅游ETF富国",
+        "code": "159766",
+        "pct": 3.74,
+        "amount": 14169.0,
+        "category": "旅游/交运"
+      },
+      {
+        "name": "酒ETF鹏华",
+        "code": "512690",
+        "pct": 3.39,
+        "amount": 73215.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF天弘",
+        "code": "159736",
+        "pct": 3.02,
+        "amount": 2776.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品ETF前海开源",
+        "code": "560420",
+        "pct": 2.88,
+        "amount": 170.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "游戏ETF华夏",
+        "code": "159869",
+        "pct": 2.88,
+        "amount": 19936.0,
+        "category": "传媒/游戏"
+      },
+      {
+        "name": "食品ETF广发",
+        "code": "563850",
+        "pct": 2.82,
+        "amount": 267.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "创业板成长ETF华夏",
+        "code": "159967",
+        "pct": 2.82,
+        "amount": 40334.0,
+        "category": "创业板"
+      },
+      {
+        "name": "食品饮料ETF招商",
+        "code": "159843",
+        "pct": 2.68,
+        "amount": 836.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "食品饮料ETF银华",
+        "code": "159862",
+        "pct": 2.68,
+        "amount": 778.0,
+        "category": "消费/白酒"
+      }
+    ]
   }
 ]
