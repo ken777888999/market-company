@@ -1,16 +1,5 @@
 [
   {
-    "time": "2026-10-02 15:00:01",
-    "turnover_avg": 1.75,
-    "turnover_median": 1.32,
-    "total_stocks": 1826,
-    "high_turnover_count": 57,
-    "margin_balance": 2579689104835.0,
-    "margin_change": -2005379068.0,
-    "margin_buy": 123856102646.0,
-    "margin_net_buy": -2005379093.0
-  },
-  {
     "time": "2026-10-05 10:30:00",
     "turnover_avg": 1.75,
     "turnover_median": 1.32,
@@ -2198,5 +2187,16 @@
     "margin_change": 1873333656.0,
     "margin_buy": 135736113925.0,
     "margin_net_buy": 1873333656.0
+  },
+  {
+    "time": "2026-12-11 10:30:00",
+    "turnover_avg": 0.91,
+    "turnover_median": 0.66,
+    "total_stocks": 1829,
+    "high_turnover_count": 32,
+    "margin_balance": 2205980129536.0,
+    "margin_change": 8724692737.0,
+    "margin_buy": 179031194838.0,
+    "margin_net_buy": 8724692737.0
   }
 ]
