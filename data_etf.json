@@ -11917,5 +11917,80 @@
         "category": "芯片/半导体"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "top10": [
+      {
+        "name": "家电ETF博时",
+        "code": "159730",
+        "pct": 1.03,
+        "amount": 247.0,
+        "category": "家电"
+      },
+      {
+        "name": "电力ETF博时",
+        "code": "561700",
+        "pct": 0.83,
+        "amount": 266.0,
+        "category": "电力"
+      },
+      {
+        "name": "煤炭ETF国泰",
+        "code": "515220",
+        "pct": 0.77,
+        "amount": 32247.0,
+        "category": "煤炭/能源"
+      },
+      {
+        "name": "粮食ETF广发",
+        "code": "159587",
+        "pct": 0.77,
+        "amount": 1355.0,
+        "category": "农业"
+      },
+      {
+        "name": "食品ETF前海开源",
+        "code": "560420",
+        "pct": 0.72,
+        "amount": 210.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "医疗器械ETF永赢",
+        "code": "159883",
+        "pct": 0.69,
+        "amount": 3737.0,
+        "category": "医药"
+      },
+      {
+        "name": "食品ETF南方",
+        "code": "515840",
+        "pct": 0.66,
+        "amount": 143.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "电力ETF天弘",
+        "code": "560450",
+        "pct": 0.65,
+        "amount": 168.0,
+        "category": "电力"
+      },
+      {
+        "name": "电力ETF南方",
+        "code": "560580",
+        "pct": 0.65,
+        "amount": 140.0,
+        "category": "电力"
+      },
+      {
+        "name": "粮食ETF鹏华",
+        "code": "159698",
+        "pct": 0.62,
+        "amount": 2809.0,
+        "category": "农业"
+      }
+    ]
   }
 ]
