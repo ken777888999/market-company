@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-23",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [],
-    "reports": []
-  },
-  {
-    "date": "2026-10-23",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -12378,6 +12371,84 @@
           "长川科技"
         ],
         "url": "https://data.eastmoney.com/notices/detail/300604/AN202612101832576487.html"
+      }
+    ],
+    "reports": []
+  },
+  {
+    "date": "2026-12-11",
+    "time": "09:00",
+    "period": "早间",
+    "announcements": [
+      {
+        "art_code": "AN202612111832598673",
+        "title": "德业股份:关于全资子公司发生火灾的公告",
+        "date": "2026-12-11",
+        "time": "07:53",
+        "category": "其他",
+        "codes": [
+          "605117"
+        ],
+        "names": [
+          "德业股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/605117/AN202612111832598673.html"
+      },
+      {
+        "art_code": "AN202612111832598403",
+        "title": "雅创电子:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金事项会议安排的公告",
+        "date": "2026-12-11",
+        "time": "07:44",
+        "category": "其他",
+        "codes": [
+          "301099"
+        ],
+        "names": [
+          "雅创电子"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612111832598403.html"
+      },
+      {
+        "art_code": "AN202612101832588837",
+        "title": "深交所并购重组审核委员会2026年第27次审议会议公告",
+        "date": "2026-12-10",
+        "time": "22:03",
+        "category": "创业板并购重组委会议公告",
+        "codes": [
+          "301099"
+        ],
+        "names": [
+          "雅创电子"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588837.html"
+      },
+      {
+        "art_code": "AN202612101832588845",
+        "title": "3-1独立财务顾问报告(上会稿)(上海雅创电子集团股份有限公司)",
+        "date": "2026-12-10",
+        "time": "22:00",
+        "category": "创业板重大资产重组独立财务顾问报告上会稿",
+        "codes": [
+          "301099"
+        ],
+        "names": [
+          "雅创电子"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588845.html"
+      },
+      {
+        "art_code": "AN202612101832588844",
+        "title": "2-1重大资产重组报告书(上会稿)(上海雅创电子集团股份有限公司)",
+        "date": "2026-12-10",
+        "time": "22:00",
+        "category": "创业板重大资产重组报告书上会稿",
+        "codes": [
+          "301099"
+        ],
+        "names": [
+          "雅创电子"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588844.html"
       }
     ],
     "reports": []
