@@ -11924,72 +11924,72 @@
       {
         "name": "家电ETF博时",
         "code": "159730",
-        "pct": 1.69,
-        "amount": 365.0,
+        "pct": 2.63,
+        "amount": 771.0,
+        "category": "家电"
+      },
+      {
+        "name": "家电ETF广发",
+        "code": "560880",
+        "pct": 1.58,
+        "amount": 3829.0,
         "category": "家电"
       },
       {
         "name": "家电ETF富国",
         "code": "561120",
-        "pct": 0.8,
-        "amount": 285.0,
+        "pct": 1.52,
+        "amount": 703.0,
         "category": "家电"
       },
       {
-        "name": "医疗ETF建信",
-        "code": "159891",
-        "pct": 0.8,
-        "amount": 731.0,
-        "category": "医药"
-      },
-      {
-        "name": "粮食ETF广发",
-        "code": "159587",
-        "pct": 0.77,
-        "amount": 1706.0,
-        "category": "农业"
-      },
-      {
-        "name": "医疗设备ETF天弘",
-        "code": "159873",
-        "pct": 0.77,
-        "amount": 370.0,
-        "category": "医药"
-      },
-      {
-        "name": "家电ETF广发",
-        "code": "560880",
-        "pct": 0.73,
-        "amount": 3514.0,
+        "name": "家电ETF国泰",
+        "code": "159996",
+        "pct": 1.34,
+        "amount": 6588.0,
         "category": "家电"
       },
       {
         "name": "消费龙头ETF工银",
         "code": "159520",
-        "pct": 0.7,
-        "amount": 301.0,
+        "pct": 1.29,
+        "amount": 411.0,
         "category": "消费/白酒"
-      },
-      {
-        "name": "医疗器械ETF永赢",
-        "code": "159883",
-        "pct": 0.69,
-        "amount": 8818.0,
-        "category": "医药"
-      },
-      {
-        "name": "红利低波100ETF工银",
-        "code": "560720",
-        "pct": 0.68,
-        "amount": 311.0,
-        "category": "红利/高股息"
       },
       {
         "name": "消费龙头ETF华宝",
         "code": "516130",
-        "pct": 0.67,
-        "amount": 991.0,
+        "pct": 1.21,
+        "amount": 1540.0,
         "category": "消费/白酒"
+      },
+      {
+        "name": "家电龙头ETF鹏华",
+        "code": "561270",
+        "pct": 1.16,
+        "amount": 908.0,
+        "category": "家电"
+      },
+      {
+        "name": "医疗器械ETF永赢",
+        "code": "159883",
+        "pct": 1.16,
+        "amount": 11380.0,
+        "category": "医药"
+      },
+      {
+        "name": "家电ETF华夏",
+        "code": "515640",
+        "pct": 1.15,
+        "amount": 71.0,
+        "category": "家电"
+      },
+      {
+        "name": "家居家电ETF永赢",
+        "code": "515730",
+        "pct": 1.12,
+        "amount": 255.0,
+        "category": "家电"
       }
     ]
   }
