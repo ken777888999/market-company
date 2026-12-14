@@ -11999,72 +11999,72 @@
       {
         "name": "汽车ETF南方",
         "code": "516840",
-        "pct": 3.24,
-        "amount": 896.0,
-        "category": "汽车"
-      },
-      {
-        "name": "汽车ETF国泰",
-        "code": "516110",
-        "pct": 3.23,
-        "amount": 2354.0,
+        "pct": 2.93,
+        "amount": 979.0,
         "category": "汽车"
       },
       {
         "name": "汽车ETF广发",
         "code": "159512",
-        "pct": 3.12,
-        "amount": 812.0,
+        "pct": 2.9,
+        "amount": 927.0,
         "category": "汽车"
       },
       {
-        "name": "汽车零部件ETF华夏",
-        "code": "562700",
-        "pct": 2.5,
-        "amount": 947.0,
-        "category": null
+        "name": "汽车ETF国泰",
+        "code": "516110",
+        "pct": 2.84,
+        "amount": 3431.0,
+        "category": "汽车"
       },
       {
-        "name": "恒生互联网ETF华夏",
-        "code": "513330",
-        "pct": 2.43,
-        "amount": 151901.0,
-        "category": "港股/中概"
-      },
-      {
-        "name": "中药ETF华泰柏瑞",
-        "code": "561510",
-        "pct": 2.41,
-        "amount": 202.0,
-        "category": "医药"
-      },
-      {
-        "name": "汽车零部件ETF广发",
-        "code": "512740",
-        "pct": 2.31,
-        "amount": 244.0,
-        "category": null
-      },
-      {
-        "name": "新能源车ETF东财",
-        "code": "159637",
-        "pct": 2.3,
-        "amount": 1108.0,
-        "category": "新能源车"
-      },
-      {
-        "name": "中药ETF汇添富",
-        "code": "560080",
-        "pct": 2.26,
-        "amount": 6162.0,
+        "name": "中药ETF鹏华",
+        "code": "159647",
+        "pct": 2.54,
+        "amount": 1991.0,
         "category": "医药"
       },
       {
         "name": "中药ETF银华",
         "code": "562390",
-        "pct": 2.26,
-        "amount": 193.0,
+        "pct": 2.49,
+        "amount": 274.0,
         "category": "医药"
+      },
+      {
+        "name": "中药ETF汇添富",
+        "code": "560080",
+        "pct": 2.46,
+        "amount": 8031.0,
+        "category": "医药"
+      },
+      {
+        "name": "恒生互联网ETF华夏",
+        "code": "513330",
+        "pct": 2.43,
+        "amount": 179965.0,
+        "category": "港股/中概"
+      },
+      {
+        "name": "中药ETF华泰柏瑞",
+        "code": "561510",
+        "pct": 2.3,
+        "amount": 210.0,
+        "category": "医药"
+      },
+      {
+        "name": "恒生科技ETF广发",
+        "code": "513380",
+        "pct": 2.24,
+        "amount": 18325.0,
+        "category": "港股/中概"
+      },
+      {
+        "name": "港股互联网ETF华宝",
+        "code": "513770",
+        "pct": 2.14,
+        "amount": 36529.0,
+        "category": "港股/中概"
       }
     ]
   }
