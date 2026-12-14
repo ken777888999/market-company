@@ -11992,5 +11992,80 @@
         "category": "家电"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "top10": [
+      {
+        "name": "汽车ETF南方",
+        "code": "516840",
+        "pct": 4.17,
+        "amount": 677.0,
+        "category": "汽车"
+      },
+      {
+        "name": "汽车ETF广发",
+        "code": "159512",
+        "pct": 4.12,
+        "amount": 697.0,
+        "category": "汽车"
+      },
+      {
+        "name": "汽车ETF国泰",
+        "code": "516110",
+        "pct": 4.02,
+        "amount": 2052.0,
+        "category": "汽车"
+      },
+      {
+        "name": "汽车零部件ETF华夏",
+        "code": "562700",
+        "pct": 3.24,
+        "amount": 742.0,
+        "category": null
+      },
+      {
+        "name": "恒生互联网ETF华夏",
+        "code": "513330",
+        "pct": 3.13,
+        "amount": 110622.0,
+        "category": "港股/中概"
+      },
+      {
+        "name": "新能源车ETF平安",
+        "code": "515700",
+        "pct": 3.08,
+        "amount": 1366.0,
+        "category": "新能源车"
+      },
+      {
+        "name": "汽车零部件ETF易方达",
+        "code": "159565",
+        "pct": 3.07,
+        "amount": 1363.0,
+        "category": null
+      },
+      {
+        "name": "新能源车ETF华夏",
+        "code": "515030",
+        "pct": 3.06,
+        "amount": 5452.0,
+        "category": "新能源车"
+      },
+      {
+        "name": "新能源车ETF华安",
+        "code": "516660",
+        "pct": 2.99,
+        "amount": 19.0,
+        "category": "新能源车"
+      },
+      {
+        "name": "汽车零部件ETF广发",
+        "code": "512740",
+        "pct": 2.97,
+        "amount": 139.0,
+        "category": null
+      }
+    ]
   }
 ]
