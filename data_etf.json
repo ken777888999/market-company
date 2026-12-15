@@ -12067,5 +12067,80 @@
         "category": "港股/中概"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "top10": [
+      {
+        "name": "机器人ETF景顺",
+        "code": "159559",
+        "pct": 1.71,
+        "amount": 6162.0,
+        "category": "机器人"
+      },
+      {
+        "name": "纳指ETF易方达",
+        "code": "159696",
+        "pct": 1.69,
+        "amount": 204.0,
+        "category": "海外QDII"
+      },
+      {
+        "name": "半导体设备ETF国泰",
+        "code": "159516",
+        "pct": 1.6,
+        "amount": 94409.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "半导体设备ETF易方达",
+        "code": "159558",
+        "pct": 1.58,
+        "amount": 49810.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "半导体设备ETF广发",
+        "code": "560780",
+        "pct": 1.56,
+        "amount": 23228.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "机器人ETF易方达",
+        "code": "159530",
+        "pct": 1.46,
+        "amount": 105614.0,
+        "category": "机器人"
+      },
+      {
+        "name": "科创半导体ETF华夏",
+        "code": "588170",
+        "pct": 1.38,
+        "amount": 483621.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "半导体设备ETF招商",
+        "code": "561980",
+        "pct": 1.25,
+        "amount": 9539.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "半导体设备ETF华夏",
+        "code": "562590",
+        "pct": 1.25,
+        "amount": 17189.0,
+        "category": "芯片/半导体"
+      },
+      {
+        "name": "消费龙头ETF工银",
+        "code": "159520",
+        "pct": 1.17,
+        "amount": 445.0,
+        "category": "消费/白酒"
+      }
+    ]
   }
 ]
