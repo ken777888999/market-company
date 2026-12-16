@@ -12147,74 +12147,74 @@
     "date": "2026-12-16",
     "top10": [
       {
-        "name": "半导体设备ETF国泰",
-        "code": "159516",
-        "pct": 1.88,
-        "amount": 143232.0,
-        "category": "芯片/半导体"
+        "name": "通信ETF易方达",
+        "code": "562630",
+        "pct": 3.13,
+        "amount": 2989.0,
+        "category": "通信/5G"
       },
       {
-        "name": "半导体设备ETF广发",
-        "code": "560780",
-        "pct": 1.74,
-        "amount": 25095.0,
-        "category": "芯片/半导体"
+        "name": "通信ETF银华",
+        "code": "159994",
+        "pct": 3.1,
+        "amount": 33771.0,
+        "category": "通信/5G"
       },
       {
-        "name": "半导体设备ETF华夏",
-        "code": "562590",
-        "pct": 1.69,
-        "amount": 17784.0,
-        "category": "芯片/半导体"
+        "name": "通信ETF富国",
+        "code": "159583",
+        "pct": 3.05,
+        "amount": 39030.0,
+        "category": "通信/5G"
       },
       {
-        "name": "半导体设备ETF易方达",
-        "code": "159558",
-        "pct": 1.63,
-        "amount": 71492.0,
-        "category": "芯片/半导体"
+        "name": "通信ETF华夏",
+        "code": "515050",
+        "pct": 3.03,
+        "amount": 49735.0,
+        "category": "通信/5G"
       },
       {
-        "name": "科创半导体ETF华夏",
-        "code": "588170",
-        "pct": 1.59,
-        "amount": 586729.0,
-        "category": "芯片/半导体"
+        "name": "科创成长ETF广发",
+        "code": "588110",
+        "pct": 2.95,
+        "amount": 3522.0,
+        "category": "科创板"
       },
       {
-        "name": "煤炭ETF国泰",
-        "code": "515220",
-        "pct": 1.58,
-        "amount": 30226.0,
-        "category": "煤炭/能源"
+        "name": "通信ETF国泰",
+        "code": "515880",
+        "pct": 2.93,
+        "amount": 232175.0,
+        "category": "通信/5G"
       },
       {
-        "name": "恒生医药ETF华夏",
-        "code": "159892",
-        "pct": 1.23,
-        "amount": 22765.0,
-        "category": "医药"
+        "name": "科创创业人工智能ETF鹏华",
+        "code": "588410",
+        "pct": 2.77,
+        "amount": 251.0,
+        "category": "AI"
       },
       {
-        "name": "创新药ETF天弘",
-        "code": "517380",
-        "pct": 1.21,
-        "amount": 1524.0,
-        "category": "医药"
+        "name": "机器人ETF易方达",
+        "code": "159530",
+        "pct": 2.71,
+        "amount": 166138.0,
+        "category": "机器人"
       },
       {
-        "name": "恒生生物科技ETF汇添富",
-        "code": "513280",
-        "pct": 1.16,
-        "amount": 1707.0,
-        "category": "医药"
+        "name": "科创成长ETF易方达",
+        "code": "588020",
+        "pct": 2.7,
+        "amount": 19881.0,
+        "category": "科创板"
       },
       {
-        "name": "恒生生物科技ETF华泰柏瑞",
-        "code": "513930",
-        "pct": 1.15,
-        "amount": 2534.0,
-        "category": "医药"
+        "name": "机器人ETF景顺",
+        "code": "159559",
+        "pct": 2.67,
+        "amount": 15165.0,
+        "category": "机器人"
       }
     ]
   }
