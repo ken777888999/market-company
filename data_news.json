@@ -1,438 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [
-      {
-        "art_code": "AN202610281831128454",
-        "title": "江丰电子:2026年第三季度报告披露提示性公告",
-        "date": "2026-10-29",
-        "time": "19:35",
-        "category": "其他",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128454.html"
-      },
-      {
-        "art_code": "AN202610281831128452",
-        "title": "江丰电子:2026年三季度报告",
-        "date": "2026-10-29",
-        "time": "19:35",
-        "category": "三季度报告全文",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128452.html"
-      },
-      {
-        "art_code": "AN202610281831125492",
-        "title": "国恩股份:H股公告:补充公告-有关收购标的公司80%股权的须予披露交易",
-        "date": "2026-10-29",
-        "time": "18:25",
-        "category": "其他",
-        "codes": [
-          "002768"
-        ],
-        "names": [
-          "国恩股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002768/AN202610281831125492.html"
-      },
-      {
-        "art_code": "AN202610281831124010",
-        "title": "拓荆科技:第二届董事会第三十三次会议决议公告",
-        "date": "2026-10-29",
-        "time": "18:12",
-        "category": "董事会决议公告",
-        "codes": [
-          "688072"
-        ],
-        "names": [
-          "拓荆科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688072/AN202610281831124010.html"
-      },
-      {
-        "art_code": "AN202610281831123913",
-        "title": "拓荆科技:关于以集中竞价交易方式回购股份的回购报告书",
-        "date": "2026-10-29",
-        "time": "18:12",
-        "category": "回购报告书",
-        "codes": [
-          "688072"
-        ],
-        "names": [
-          "拓荆科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688072/AN202610281831123913.html"
-      },
-      {
-        "art_code": "AN202610281831123912",
-        "title": "拓荆科技:2026年第三季度报告",
-        "date": "2026-10-29",
-        "time": "18:12",
-        "category": "三季度报告全文",
-        "codes": [
-          "688072"
-        ],
-        "names": [
-          "拓荆科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688072/AN202610281831123912.html"
-      },
-      {
-        "art_code": "AN202610281831120760",
-        "title": "广合科技:第三届董事会第六次会议决议公告",
-        "date": "2026-10-29",
-        "time": "17:42",
-        "category": "董事会决议公告",
-        "codes": [
-          "001389"
-        ],
-        "names": [
-          "广合科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001389/AN202610281831120760.html"
-      },
-      {
-        "art_code": "AN202610281831120758",
-        "title": "广合科技:关于以集中竞价方式回购公司A股股份方案的公告",
-        "date": "2026-10-29",
-        "time": "17:42",
-        "category": "回购预案",
-        "codes": [
-          "001389"
-        ],
-        "names": [
-          "广合科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001389/AN202610281831120758.html"
-      },
-      {
-        "art_code": "AN202610281831116074",
-        "title": "天孚通信:2026年三季度报告",
-        "date": "2026-10-29",
-        "time": "16:56",
-        "category": "三季度报告全文",
-        "codes": [
-          "300394"
-        ],
-        "names": [
-          "天孚通信"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300394/AN202610281831116074.html"
-      },
-      {
-        "art_code": "AN202610281831116071",
-        "title": "天孚通信:第五届董事会第十三次会议决议公告",
-        "date": "2026-10-29",
-        "time": "16:56",
-        "category": "董事会决议公告",
-        "codes": [
-          "300394"
-        ],
-        "names": [
-          "天孚通信"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300394/AN202610281831116071.html"
-      },
-      {
-        "art_code": "AN202610281831112220",
-        "title": "中瓷电子:2026年三季度报告",
-        "date": "2026-10-29",
-        "time": "16:42",
-        "category": "三季度报告全文",
-        "codes": [
-          "003031"
-        ],
-        "names": [
-          "中瓷电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/003031/AN202610281831112220.html"
-      },
-      {
-        "art_code": "AN202610281831112221",
-        "title": "中瓷电子:第二届董事会第四十二次会议决议公告",
-        "date": "2026-10-29",
-        "time": "16:42",
-        "category": "董事会决议公告",
-        "codes": [
-          "003031"
-        ],
-        "names": [
-          "中瓷电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/003031/AN202610281831112221.html"
-      },
-      {
-        "art_code": "AN202610281831106879",
-        "title": "恒逸石化:关于解除对控股子公司担保责任的公告",
-        "date": "2026-10-29",
-        "time": "16:29",
-        "category": "提供/对外担保公告",
-        "codes": [
-          "000703"
-        ],
-        "names": [
-          "恒逸石化"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000703/AN202610281831106879.html"
-      },
-      {
-        "art_code": "AN202610281831106476",
-        "title": "三环集团:第十二届董事会第五次会议决议公告",
-        "date": "2026-10-29",
-        "time": "16:26",
-        "category": "董事会决议公告",
-        "codes": [
-          "300408"
-        ],
-        "names": [
-          "三环集团"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300408/AN202610281831106476.html"
-      },
-      {
-        "art_code": "AN202610281831106441",
-        "title": "三环集团:2026年三季度报告",
-        "date": "2026-10-29",
-        "time": "16:26",
-        "category": "三季度报告全文",
-        "codes": [
-          "300408"
-        ],
-        "names": [
-          "三环集团"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300408/AN202610281831106441.html"
-      },
-      {
-        "art_code": "AN202610281831103840",
-        "title": "智微智能:关于2026年前三季度计提资产减值准备的公告",
-        "date": "2026-10-29",
-        "time": "16:02",
-        "category": "其他",
-        "codes": [
-          "001339"
-        ],
-        "names": [
-          "智微智能"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001339/AN202610281831103840.html"
-      },
-      {
-        "art_code": "AN202610281831103849",
-        "title": "智微智能:第三届董事会第十二次会议决议公告",
-        "date": "2026-10-29",
-        "time": "16:02",
-        "category": "董事会决议公告",
-        "codes": [
-          "001339"
-        ],
-        "names": [
-          "智微智能"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001339/AN202610281831103849.html"
-      },
-      {
-        "art_code": "AN202610281831103680",
-        "title": "智微智能:董事会关于会计估计变更合理性的说明",
-        "date": "2026-10-29",
-        "time": "16:01",
-        "category": "专项说明/独立意见",
-        "codes": [
-          "001339"
-        ],
-        "names": [
-          "智微智能"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001339/AN202610281831103680.html"
-      },
-      {
-        "art_code": "AN202610281831103677",
-        "title": "智微智能:关于会计估计变更的公告",
-        "date": "2026-10-29",
-        "time": "16:01",
-        "category": "其他",
-        "codes": [
-          "001339"
-        ],
-        "names": [
-          "智微智能"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001339/AN202610281831103677.html"
-      },
-      {
-        "art_code": "AN202610281831101937",
-        "title": "东山精密:关于境外上市股份(H股)挂牌并上市交易的公告",
-        "date": "2026-10-29",
-        "time": "15:52",
-        "category": "其他",
-        "codes": [
-          "002384"
-        ],
-        "names": [
-          "东山精密"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002384/AN202610281831101937.html"
-      },
-      {
-        "art_code": "AN202610281831103692",
-        "title": "智微智能:2026年三季度报告",
-        "date": "2026-10-29",
-        "time": "16:01",
-        "category": "三季度报告全文",
-        "codes": [
-          "001339"
-        ],
-        "names": [
-          "智微智能"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001339/AN202610281831103692.html"
-      },
-      {
-        "art_code": "AN202610281831128446",
-        "title": "江丰电子:第四届董事会第四十二次会议决议公告",
-        "date": "2026-10-28",
-        "time": "19:35",
-        "category": "董事会决议公告",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128446.html"
-      },
-      {
-        "art_code": "AN202610281831128437",
-        "title": "江丰电子:关于放弃参股公司增资优先认缴出资权暨关联交易的公告",
-        "date": "2026-10-28",
-        "time": "19:35",
-        "category": "增资扩股,关联交易",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128437.html"
-      },
-      {
-        "art_code": "AN202610281831128433",
-        "title": "江丰电子:关于回购公司股份方案的公告",
-        "date": "2026-10-28",
-        "time": "19:35",
-        "category": "回购预案",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128433.html"
-      },
-      {
-        "art_code": "AN202610281831128448",
-        "title": "江丰电子:国泰海通证券股份有限公司关于宁波江丰电子材料股份有限公司放弃参股公司增资优先认缴出资权暨关联交易的核查意见",
-        "date": "2026-10-28",
-        "time": "19:35",
-        "category": "保荐/核查意见",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128448.html"
-      },
-      {
-        "art_code": "AN202610281831128441",
-        "title": "江丰电子:回购股份报告书",
-        "date": "2026-10-28",
-        "time": "19:35",
-        "category": "回购报告书",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128441.html"
-      },
-      {
-        "art_code": "AN202610281831128440",
-        "title": "江丰电子:关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
-        "date": "2026-10-28",
-        "time": "19:35",
-        "category": "回购进展情况",
-        "codes": [
-          "300666"
-        ],
-        "names": [
-          "江丰电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202610281831128440.html"
-      },
-      {
-        "art_code": "AN202610281831127813",
-        "title": "鼎龙股份:300054鼎龙股份投资者关系管理信息20261028",
-        "date": "2026-10-28",
-        "time": "19:19",
-        "category": "调研活动",
-        "codes": [
-          "300054"
-        ],
-        "names": [
-          "鼎龙股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300054/AN202610281831127813.html"
-      },
-      {
-        "art_code": "AN202610281831070458",
-        "title": "301536星宸科技投资者关系管理信息20261028",
-        "date": "2026-10-28",
-        "time": "10:33",
-        "category": "调研活动",
-        "codes": [
-          "301536"
-        ],
-        "names": [
-          "星宸科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/301536/AN202610281831070458.html"
-      }
-    ],
-    "reports": [
-      {
-        "code": "301536",
-        "name": "星宸科技",
-        "title": "2026年三季报点评：Q3业绩保持高增，端侧AI持续放量",
-        "org": "东吴证券",
-        "rating": "",
-        "date": "2026-10-28",
-        "digest": ""
-      },
-      {
-        "code": "301536",
-        "name": "星宸科技",
-        "title": "Q3业绩大幅预增，端边侧AI量价齐升",
-        "org": "华金证券",
-        "rating": "",
-        "date": "2026-10-28",
-        "digest": ""
-      }
-    ]
-  },
-  {
     "date": "2026-10-29",
     "time": "09:00",
     "period": "早间",
@@ -11259,6 +10826,112 @@
     "time": "09:00",
     "period": "早间",
     "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-12-16",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [
+      {
+        "art_code": "AN202612161832794208",
+        "title": "智微智能:关于使用部分闲置募集资金及闲置自有资金进行现金管理的公告",
+        "date": "2026-12-16",
+        "time": "18:23",
+        "category": "投资理财",
+        "codes": [
+          "001339"
+        ],
+        "names": [
+          "智微智能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001339/AN202612161832794208.html"
+      },
+      {
+        "art_code": "AN202612161832794207",
+        "title": "智微智能:关于公司及子公司2027年度向银行等金融机构申请综合授信额度的公告",
+        "date": "2026-12-16",
+        "time": "18:23",
+        "category": "借贷",
+        "codes": [
+          "001339"
+        ],
+        "names": [
+          "智微智能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001339/AN202612161832794207.html"
+      },
+      {
+        "art_code": "AN202612161832794209",
+        "title": "智微智能:关于公司开展外汇套期保值业务的可行性分析报告",
+        "date": "2026-12-16",
+        "time": "18:23",
+        "category": "其他",
+        "codes": [
+          "001339"
+        ],
+        "names": [
+          "智微智能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001339/AN202612161832794209.html"
+      },
+      {
+        "art_code": "AN202612161832794177",
+        "title": "智微智能:华泰联合证券有限责任公司关于深圳市智微智能科技股份有限公司使用部分闲置募集资金及闲置自有资金进行现金管理的核查意见",
+        "date": "2026-12-16",
+        "time": "18:22",
+        "category": "保荐/核查意见",
+        "codes": [
+          "001339"
+        ],
+        "names": [
+          "智微智能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001339/AN202612161832794177.html"
+      },
+      {
+        "art_code": "AN202612161832794179",
+        "title": "智微智能:关于2027年度开展外汇套期保值业务的公告",
+        "date": "2026-12-16",
+        "time": "18:22",
+        "category": "其他",
+        "codes": [
+          "001339"
+        ],
+        "names": [
+          "智微智能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001339/AN202612161832794179.html"
+      },
+      {
+        "art_code": "AN202612161832793992",
+        "title": "沪电股份:投资者活动关系记录表",
+        "date": "2026-12-16",
+        "time": "18:20",
+        "category": "调研活动",
+        "codes": [
+          "002463"
+        ],
+        "names": [
+          "沪电股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/002463/AN202612161832793992.html"
+      },
+      {
+        "art_code": "AN202612161832785084",
+        "title": "兆易创新:兆易创新关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+        "date": "2026-12-16",
+        "time": "16:50",
+        "category": "权益变动报告书",
+        "codes": [
+          "603986"
+        ],
+        "names": [
+          "兆易创新"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603986/AN202612161832785084.html"
+      }
+    ],
     "reports": []
   }
 ]
