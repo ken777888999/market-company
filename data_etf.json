@@ -12224,72 +12224,72 @@
       {
         "name": "能源化工ETF建信",
         "code": "159981",
-        "pct": 4.82,
-        "amount": 64502.0,
+        "pct": 5.43,
+        "amount": 86425.0,
         "category": "煤炭/能源"
       },
       {
         "name": "日经225ETF易方达",
         "code": "513000",
-        "pct": 2.61,
-        "amount": 12721.0,
+        "pct": 3.53,
+        "amount": 18199.0,
         "category": "海外QDII"
       },
       {
         "name": "日经225ETF华安",
         "code": "513880",
-        "pct": 2.48,
-        "amount": 13043.0,
+        "pct": 3.3,
+        "amount": 18321.0,
         "category": "海外QDII"
       },
       {
-        "name": "纳指生物科技ETF汇添富",
-        "code": "513290",
-        "pct": 2.36,
-        "amount": 27099.0,
+        "name": "日经ETF工银",
+        "code": "159866",
+        "pct": 2.76,
+        "amount": 22213.0,
+        "category": "海外QDII"
+      },
+      {
+        "name": "日经ETF华夏",
+        "code": "513520",
+        "pct": 2.71,
+        "amount": 19711.0,
+        "category": "海外QDII"
+      },
+      {
+        "name": "标普生物科技ETF嘉实",
+        "code": "159502",
+        "pct": 2.43,
+        "amount": 23894.0,
         "category": "医药"
       },
       {
         "name": "标普油气ETF富国",
         "code": "513350",
         "pct": 2.24,
-        "amount": 28724.0,
+        "amount": 37062.0,
         "category": "海外QDII"
       },
       {
-        "name": "标普油气ETF嘉实",
-        "code": "159518",
+        "name": "纳指生物科技ETF汇添富",
+        "code": "513290",
         "pct": 2.2,
-        "amount": 21969.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "日经ETF工银",
-        "code": "159866",
-        "pct": 2.14,
-        "amount": 15868.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "标普生物科技ETF嘉实",
-        "code": "159502",
-        "pct": 2.11,
-        "amount": 17065.0,
+        "amount": 31775.0,
         "category": "医药"
       },
       {
-        "name": "日经ETF华夏",
-        "code": "513520",
-        "pct": 2.1,
-        "amount": 14872.0,
-        "category": "海外QDII"
+        "name": "通信ETF银华",
+        "code": "159994",
+        "pct": 2.14,
+        "amount": 15597.0,
+        "category": "通信/5G"
       },
       {
-        "name": "黄金股ETF永赢",
-        "code": "517520",
-        "pct": 1.91,
-        "amount": 16457.0,
-        "category": "有色/资源"
+        "name": "消费电子ETF平安",
+        "code": "561600",
+        "pct": 2.04,
+        "amount": 1316.0,
+        "category": "消费/白酒"
       }
     ]
   }
