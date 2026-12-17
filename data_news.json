@@ -1,52 +1,6 @@
 [
   {
     "date": "2026-10-29",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [
-      {
-        "art_code": "AN202610281831130791",
-        "title": "协创数据:2026年10月27日、2026年10月28日投资者关系活动记录表",
-        "date": "2026-10-28",
-        "time": "21:39",
-        "category": "调研活动",
-        "codes": [
-          "300857"
-        ],
-        "names": [
-          "协创数据"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300857/AN202610281831130791.html"
-      },
-      {
-        "art_code": "AN202610281831130737",
-        "title": "2026年10月28日天孚通信投资者关系活动记录表",
-        "date": "2026-10-28",
-        "time": "21:31",
-        "category": "调研活动",
-        "codes": [
-          "300394"
-        ],
-        "names": [
-          "天孚通信"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300394/AN202610281831130737.html"
-      }
-    ],
-    "reports": [
-      {
-        "code": "301536",
-        "name": "星宸科技",
-        "title": "2026年三季报点评：Q3业绩保持高增，端侧AI持续放量",
-        "org": "东吴证券",
-        "rating": "",
-        "date": "2026-10-28",
-        "digest": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-10-29",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -10932,6 +10886,13 @@
         "url": "https://data.eastmoney.com/notices/detail/603986/AN202612161832785084.html"
       }
     ],
+    "reports": []
+  },
+  {
+    "date": "2026-12-17",
+    "time": "09:00",
+    "period": "早间",
+    "announcements": [],
     "reports": []
   }
 ]
