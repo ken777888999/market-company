@@ -12299,72 +12299,72 @@
       {
         "name": "纳指生物科技ETF汇添富",
         "code": "513290",
-        "pct": 3.18,
-        "amount": 33437.0,
+        "pct": 3.74,
+        "amount": 48234.0,
         "category": "医药"
+      },
+      {
+        "name": "纳斯达克ETF华夏",
+        "code": "513300",
+        "pct": 2.23,
+        "amount": 47116.0,
+        "category": "海外QDII"
       },
       {
         "name": "纳指科技ETF景顺",
         "code": "159509",
-        "pct": 2.01,
-        "amount": 51100.0,
+        "pct": 1.9,
+        "amount": 65382.0,
         "category": "海外QDII"
       },
       {
         "name": "标普生物科技ETF嘉实",
         "code": "159502",
-        "pct": 1.62,
-        "amount": 21352.0,
+        "pct": 1.87,
+        "amount": 27392.0,
+        "category": "医药"
+      },
+      {
+        "name": "纳指ETF国泰",
+        "code": "513100",
+        "pct": 1.76,
+        "amount": 34473.0,
+        "category": "海外QDII"
+      },
+      {
+        "name": "旅游ETF富国",
+        "code": "159766",
+        "pct": 1.66,
+        "amount": 19945.0,
+        "category": "旅游/交运"
+      },
+      {
+        "name": "湖北ETF博时",
+        "code": "159743",
+        "pct": 1.51,
+        "amount": 18.0,
+        "category": null
+      },
+      {
+        "name": "旅游ETF华夏",
+        "code": "562510",
+        "pct": 1.45,
+        "amount": 4604.0,
+        "category": "旅游/交运"
+      },
+      {
+        "name": "创新药ETF天弘",
+        "code": "517380",
+        "pct": 1.43,
+        "amount": 7890.0,
         "category": "医药"
       },
       {
         "name": "豆粕ETF华夏",
         "code": "159985",
-        "pct": 1.49,
-        "amount": 22485.0,
+        "pct": 1.4,
+        "amount": 31111.0,
         "category": null
-      },
-      {
-        "name": "纳斯达克ETF华夏",
-        "code": "513300",
-        "pct": 1.46,
-        "amount": 35701.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "纳指ETF国泰",
-        "code": "513100",
-        "pct": 1.42,
-        "amount": 27200.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "道琼斯ETF鹏华",
-        "code": "513400",
-        "pct": 1.42,
-        "amount": 36202.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "纳指ETF易方达",
-        "code": "159696",
-        "pct": 1.22,
-        "amount": 3463.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "纳指ETF嘉实",
-        "code": "159501",
-        "pct": 1.21,
-        "amount": 12644.0,
-        "category": "海外QDII"
-      },
-      {
-        "name": "纳斯达克100ETF招商",
-        "code": "159659",
-        "pct": 1.19,
-        "amount": 10570.0,
-        "category": "海外QDII"
       }
     ]
   }
