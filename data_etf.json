@@ -12374,72 +12374,72 @@
       {
         "name": "软件ETF招商",
         "code": "159899",
-        "pct": 5.81,
-        "amount": 2753.0,
+        "pct": 7.85,
+        "amount": 4482.0,
         "category": "计算机/信创"
       },
       {
         "name": "软件ETF华安",
         "code": "561010",
-        "pct": 5.59,
-        "amount": 1450.0,
+        "pct": 7.75,
+        "amount": 2334.0,
         "category": "计算机/信创"
       },
       {
         "name": "软件ETF汇添富",
         "code": "159590",
-        "pct": 5.51,
-        "amount": 3731.0,
+        "pct": 7.52,
+        "amount": 5328.0,
         "category": "计算机/信创"
       },
       {
         "name": "软件ETF国泰",
         "code": "515230",
-        "pct": 5.31,
-        "amount": 22616.0,
+        "pct": 7.4,
+        "amount": 33367.0,
         "category": "计算机/信创"
       },
       {
         "name": "信创ETF汇添富",
         "code": "560850",
-        "pct": 5.08,
-        "amount": 574.0,
+        "pct": 7.27,
+        "amount": 772.0,
         "category": "计算机/信创"
       },
       {
-        "name": "软件ETF易方达",
-        "code": "562930",
-        "pct": 4.92,
-        "amount": 4654.0,
+        "name": "计算机ETF南方",
+        "code": "159586",
+        "pct": 7.01,
+        "amount": 1780.0,
         "category": "计算机/信创"
       },
       {
         "name": "信息安全ETF易方达",
         "code": "562920",
-        "pct": 4.88,
-        "amount": 1941.0,
+        "pct": 6.85,
+        "amount": 3256.0,
         "category": null
       },
       {
-        "name": "计算机ETF南方",
-        "code": "159586",
-        "pct": 4.85,
-        "amount": 1231.0,
+        "name": "软件ETF易方达",
+        "code": "562930",
+        "pct": 6.83,
+        "amount": 6473.0,
         "category": "计算机/信创"
       },
       {
         "name": "软件ETF嘉实",
         "code": "159852",
-        "pct": 4.82,
-        "amount": 44736.0,
+        "pct": 6.81,
+        "amount": 63270.0,
         "category": "计算机/信创"
       },
       {
-        "name": "信息安全ETF嘉实",
-        "code": "159613",
-        "pct": 4.79,
-        "amount": 3244.0,
-        "category": null
+        "name": "信创ETF华宝",
+        "code": "562030",
+        "pct": 6.76,
+        "amount": 494.0,
+        "category": "计算机/信创"
       }
     ]
   }
