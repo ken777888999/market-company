@@ -12599,71 +12599,71 @@
       {
         "name": "港股通100ETF易方达",
         "code": "159788",
-        "pct": 6.71,
-        "amount": 10313.0,
+        "pct": 7.69,
+        "amount": 19265.0,
         "category": "港股/中概"
       },
       {
         "name": "机器人ETF易方达",
         "code": "159530",
-        "pct": 6.05,
-        "amount": 276977.0,
+        "pct": 6.35,
+        "amount": 310008.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF景顺",
         "code": "159559",
-        "pct": 6.03,
-        "amount": 25152.0,
+        "pct": 6.12,
+        "amount": 27148.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF万家",
+        "code": "560630",
+        "pct": 5.31,
+        "amount": 1556.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF华夏",
         "code": "562500",
-        "pct": 5.14,
-        "amount": 120271.0,
+        "pct": 5.25,
+        "amount": 135194.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF天弘",
         "code": "159770",
         "pct": 5.05,
-        "amount": 22644.0,
-        "category": "机器人"
-      },
-      {
-        "name": "机器人ETF万家",
-        "code": "560630",
-        "pct": 5.01,
-        "amount": 1211.0,
+        "amount": 25464.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF招商",
         "code": "560770",
         "pct": 5.01,
-        "amount": 3567.0,
+        "amount": 4177.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF嘉实",
         "code": "159526",
-        "pct": 4.9,
-        "amount": 3838.0,
+        "pct": 4.98,
+        "amount": 4171.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF银华",
         "code": "562360",
-        "pct": 4.85,
-        "amount": 2360.0,
+        "pct": 4.95,
+        "amount": 2760.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF国泰",
         "code": "159551",
-        "pct": 4.8,
-        "amount": 2637.0,
+        "pct": 4.71,
+        "amount": 2879.0,
         "category": "机器人"
       }
     ]
