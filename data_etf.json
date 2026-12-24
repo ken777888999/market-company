@@ -12592,5 +12592,80 @@
         "category": "港股/中概"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "top10": [
+      {
+        "name": "机器人ETF易方达",
+        "code": "159530",
+        "pct": 6.57,
+        "amount": 184786.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF景顺",
+        "code": "159559",
+        "pct": 6.28,
+        "amount": 17376.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF华夏",
+        "code": "562500",
+        "pct": 5.14,
+        "amount": 77660.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF万家",
+        "code": "560630",
+        "pct": 5.11,
+        "amount": 561.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF天弘",
+        "code": "159770",
+        "pct": 5.05,
+        "amount": 12784.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF招商",
+        "code": "560770",
+        "pct": 5.01,
+        "amount": 1828.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF嘉实",
+        "code": "159526",
+        "pct": 4.98,
+        "amount": 2461.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF银华",
+        "code": "562360",
+        "pct": 4.95,
+        "amount": 1360.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF国泰",
+        "code": "159551",
+        "pct": 4.8,
+        "amount": 1381.0,
+        "category": "机器人"
+      },
+      {
+        "name": "汽车零部件ETF广发",
+        "code": "512740",
+        "pct": 4.37,
+        "amount": 173.0,
+        "category": null
+      }
+    ]
   }
 ]
