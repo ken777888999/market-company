@@ -12597,74 +12597,74 @@
     "date": "2026-12-24",
     "top10": [
       {
+        "name": "港股通100ETF易方达",
+        "code": "159788",
+        "pct": 6.71,
+        "amount": 10313.0,
+        "category": "港股/中概"
+      },
+      {
         "name": "机器人ETF易方达",
         "code": "159530",
-        "pct": 5.23,
-        "amount": 242795.0,
+        "pct": 6.05,
+        "amount": 276977.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF景顺",
         "code": "159559",
-        "pct": 5.12,
-        "amount": 23213.0,
-        "category": "机器人"
-      },
-      {
-        "name": "机器人ETF万家",
-        "code": "560630",
-        "pct": 4.5,
-        "amount": 892.0,
+        "pct": 6.03,
+        "amount": 25152.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF华夏",
         "code": "562500",
-        "pct": 4.45,
-        "amount": 106727.0,
+        "pct": 5.14,
+        "amount": 120271.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF天弘",
         "code": "159770",
-        "pct": 4.4,
-        "amount": 19140.0,
+        "pct": 5.05,
+        "amount": 22644.0,
+        "category": "机器人"
+      },
+      {
+        "name": "机器人ETF万家",
+        "code": "560630",
+        "pct": 5.01,
+        "amount": 1211.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF招商",
         "code": "560770",
-        "pct": 4.33,
-        "amount": 2983.0,
+        "pct": 5.01,
+        "amount": 3567.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF嘉实",
         "code": "159526",
-        "pct": 4.29,
-        "amount": 3425.0,
+        "pct": 4.9,
+        "amount": 3838.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF银华",
         "code": "562360",
-        "pct": 4.21,
-        "amount": 2005.0,
+        "pct": 4.85,
+        "amount": 2360.0,
         "category": "机器人"
       },
       {
         "name": "机器人ETF国泰",
         "code": "159551",
-        "pct": 4.01,
-        "amount": 1838.0,
+        "pct": 4.8,
+        "amount": 2637.0,
         "category": "机器人"
-      },
-      {
-        "name": "汽车零部件ETF广发",
-        "code": "512740",
-        "pct": 3.84,
-        "amount": 258.0,
-        "category": null
       }
     ]
   }
