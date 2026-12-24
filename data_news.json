@@ -1,23 +1,6 @@
 [
   {
     "date": "2026-11-05",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [],
-    "reports": [
-      {
-        "code": "300054",
-        "name": "鼎龙股份",
-        "title": "公司简评报告：产品竞争力持续增强，CMP抛光垫单季收入创新高",
-        "org": "东海证券",
-        "rating": "",
-        "date": "2026-11-04",
-        "digest": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-11-05",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -8352,6 +8335,98 @@
           "智微智能"
         ],
         "url": "https://data.eastmoney.com/notices/detail/001339/AN202612231833045228.html"
+      }
+    ],
+    "reports": []
+  },
+  {
+    "date": "2026-12-24",
+    "time": "09:00",
+    "period": "早间",
+    "announcements": [
+      {
+        "art_code": "AN202612231833055895",
+        "title": "金海通:天津金海通半导体设备股份有限公司向不特定对象发行可转换公司债券信用评级报告",
+        "date": "2026-12-23",
+        "time": "22:21",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612231833055895.html"
+      },
+      {
+        "art_code": "AN202612231833055899",
+        "title": "金海通:天津金海通半导体设备股份有限公司向不特定对象发行可转换公司债券募集说明书",
+        "date": "2026-12-23",
+        "time": "22:21",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612231833055899.html"
+      },
+      {
+        "art_code": "AN202612231833055897",
+        "title": "金海通:2025年员工持股计划第二次持有人会议决议公告",
+        "date": "2026-12-23",
+        "time": "22:21",
+        "category": "员工持股计划",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612231833055897.html"
+      },
+      {
+        "art_code": "AN202612231833055893",
+        "title": "金海通:向不特定对象发行可转换公司债券发行公告",
+        "date": "2026-12-23",
+        "time": "22:21",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612231833055893.html"
+      },
+      {
+        "art_code": "AN202612231833055896",
+        "title": "金海通:向不特定对象发行可转换公司债券网上路演公告",
+        "date": "2026-12-23",
+        "time": "22:21",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612231833055896.html"
+      },
+      {
+        "art_code": "AN202612231833055900",
+        "title": "金海通:天津金海通半导体设备股份有限公司向不特定对象发行可转换公司债券募集说明书摘要",
+        "date": "2026-12-23",
+        "time": "22:21",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612231833055900.html"
       }
     ],
     "reports": []
