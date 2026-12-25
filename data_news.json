@@ -1,32 +1,6 @@
 [
   {
     "date": "2026-11-06",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [],
-    "reports": [
-      {
-        "code": "300308",
-        "name": "中际旭创",
-        "title": "公司事件点评报告：光模块需求保持强劲，多路径方案综合布局",
-        "org": "华鑫证券",
-        "rating": "",
-        "date": "2026-11-05",
-        "digest": ""
-      },
-      {
-        "code": "300857",
-        "name": "协创数据",
-        "title": "营收和净利润持续高增，股权激励彰显长期成长信心",
-        "org": "山西证券",
-        "rating": "",
-        "date": "2026-11-05",
-        "digest": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -8340,6 +8314,13 @@
         "url": "https://data.eastmoney.com/notices/detail/688257/AN202612241833094881.html"
       }
     ],
+    "reports": []
+  },
+  {
+    "date": "2026-12-25",
+    "time": "09:00",
+    "period": "早间",
+    "announcements": [],
     "reports": []
   }
 ]
