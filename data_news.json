@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [],
-    "reports": [
-      {
-        "code": "605117",
-        "name": "德业股份",
-        "title": "业绩高增延续，工商储布局加速",
-        "org": "华安证券",
-        "rating": "",
-        "date": "2026-11-07",
-        "digest": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-08",
     "time": "09:00",
     "period": "早间",
@@ -7949,6 +7932,13 @@
     "date": "2026-12-26",
     "time": "09:00",
     "period": "早间",
+    "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-12-26",
+    "time": "21:00",
+    "period": "晚间",
     "announcements": [],
     "reports": []
   }
