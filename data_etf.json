@@ -12742,5 +12742,80 @@
         "category": "消费/白酒"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "top10": [
+      {
+        "name": "标普500ETF国泰",
+        "code": "159612",
+        "pct": 1.68,
+        "amount": 4957.0,
+        "category": "海外QDII"
+      },
+      {
+        "name": "标普油气ETF富国",
+        "code": "513350",
+        "pct": 1.64,
+        "amount": 40101.0,
+        "category": "海外QDII"
+      },
+      {
+        "name": "金融地产ETF国投瑞银",
+        "code": "159933",
+        "pct": 1.58,
+        "amount": 6.0,
+        "category": "银行"
+      },
+      {
+        "name": "港股通100ETF易方达",
+        "code": "159788",
+        "pct": 1.39,
+        "amount": 69647.0,
+        "category": "港股/中概"
+      },
+      {
+        "name": "金融ETF国泰",
+        "code": "510230",
+        "pct": 1.24,
+        "amount": 8427.0,
+        "category": "银行"
+      },
+      {
+        "name": "稀土ETF易方达",
+        "code": "159715",
+        "pct": 1.19,
+        "amount": 4981.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "稀有金属ETF鹏华",
+        "code": "561250",
+        "pct": 1.1,
+        "amount": 83.0,
+        "category": "有色/资源"
+      },
+      {
+        "name": "金融地产ETF华夏",
+        "code": "510650",
+        "pct": 1.05,
+        "amount": 382.0,
+        "category": "银行"
+      },
+      {
+        "name": "标普消费ETF景顺",
+        "code": "159529",
+        "pct": 1.05,
+        "amount": 20267.0,
+        "category": "消费/白酒"
+      },
+      {
+        "name": "A500红利ETF国联安",
+        "code": "560570",
+        "pct": 1.03,
+        "amount": 3942.0,
+        "category": "红利/高股息"
+      }
+    ]
   }
 ]
