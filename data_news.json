@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-08",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [],
-    "reports": []
-  },
-  {
     "date": "2026-11-09",
     "time": "09:00",
     "period": "早间",
@@ -7928,6 +7921,13 @@
   {
     "date": "2026-12-27",
     "time": "09:00",
+    "period": "早间",
+    "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-12-27",
+    "time": "14:13",
     "period": "早间",
     "announcements": [],
     "reports": []
