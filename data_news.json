@@ -1,214 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [
-      {
-        "art_code": "AN202611101831596054",
-        "title": "普冉股份:普冉半导体(上海)股份有限公司非金融企业债务融资工具信息披露事务管理制度",
-        "date": "2026-11-11",
-        "time": "20:02",
-        "category": "管理办法/制度",
-        "codes": [
-          "688766"
-        ],
-        "names": [
-          "普冉股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688766/AN202611101831596054.html"
-      },
-      {
-        "art_code": "AN202611101831596055",
-        "title": "普冉股份:普冉半导体(上海)股份有限公司关于公司拟注册发行中期票据的公告",
-        "date": "2026-11-11",
-        "time": "20:02",
-        "category": "其他",
-        "codes": [
-          "688766"
-        ],
-        "names": [
-          "普冉股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688766/AN202611101831596055.html"
-      },
-      {
-        "art_code": "AN202611101831596052",
-        "title": "普冉股份:普冉半导体(上海)股份有限公司关于筹划发行H股股票并在香港联合交易所有限公司上市的提示性公告",
-        "date": "2026-11-11",
-        "time": "20:02",
-        "category": "其他",
-        "codes": [
-          "688766"
-        ],
-        "names": [
-          "普冉股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688766/AN202611101831596052.html"
-      },
-      {
-        "art_code": "AN202611101831596053",
-        "title": "普冉股份:关于第三届董事会第十二次会议决议公告",
-        "date": "2026-11-11",
-        "time": "20:02",
-        "category": "董事会决议公告",
-        "codes": [
-          "688766"
-        ],
-        "names": [
-          "普冉股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688766/AN202611101831596053.html"
-      },
-      {
-        "art_code": "AN202611101831592846",
-        "title": "中钨高新:2026年第三次临时股东会决议公告",
-        "date": "2026-11-11",
-        "time": "18:04",
-        "category": "股东大会决议公告",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202611101831592846.html"
-      },
-      {
-        "art_code": "AN202611101831592851",
-        "title": "中钨高新:北京市嘉源律师事务所关于中钨高新材料股份有限公司2026年第三次临时股东会的法律意见书",
-        "date": "2026-11-11",
-        "time": "18:04",
-        "category": "法律意见书",
-        "codes": [
-          "000657"
-        ],
-        "names": [
-          "中钨高新"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/000657/AN202611101831592851.html"
-      },
-      {
-        "art_code": "AN202611101831592599",
-        "title": "澜起科技:澜起科技关于召开2026年第三季度业绩说明会的公告",
-        "date": "2026-11-11",
-        "time": "18:00",
-        "category": "其他",
-        "codes": [
-          "688008"
-        ],
-        "names": [
-          "澜起科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688008/AN202611101831592599.html"
-      },
-      {
-        "art_code": "AN202611101831588774",
-        "title": "广合科技:关于回购股份事项前十名股东和前十名无限售条件A股股东持股情况的公告",
-        "date": "2026-11-11",
-        "time": "16:46",
-        "category": "回购进展情况",
-        "codes": [
-          "001389"
-        ],
-        "names": [
-          "广合科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001389/AN202611101831588774.html"
-      },
-      {
-        "art_code": "AN202611101831583918",
-        "title": "桐昆股份:桐昆集团股份有限公司2026年第五次临时股东会会议资料",
-        "date": "2026-11-11",
-        "time": "15:49",
-        "category": "股东大会资料",
-        "codes": [
-          "601233"
-        ],
-        "names": [
-          "桐昆股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/601233/AN202611101831583918.html"
-      },
-      {
-        "art_code": "AN202611101831583096",
-        "title": "赛分科技:苏州赛分科技股份有限公司关于召开2026年第三季度业绩说明会的公告",
-        "date": "2026-11-11",
-        "time": "15:32",
-        "category": "其他",
-        "codes": [
-          "688758"
-        ],
-        "names": [
-          "赛分科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688758/AN202611101831583096.html"
-      },
-      {
-        "art_code": "AN202611101831583078",
-        "title": "桐昆股份:桐昆集团股份有限公司关于召开2026年第五次临时股东会的提示性公告",
-        "date": "2026-11-11",
-        "time": "15:32",
-        "category": "召开股东大会提示性公告",
-        "codes": [
-          "601233"
-        ],
-        "names": [
-          "桐昆股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/601233/AN202611101831583078.html"
-      },
-      {
-        "art_code": "AN202611101831589601",
-        "title": "上海新阳:关于实际控制人部分股份质押的公告",
-        "date": "2026-11-10",
-        "time": "16:59",
-        "category": "股份质押、冻结",
-        "codes": [
-          "300236"
-        ],
-        "names": [
-          "上海新阳"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300236/AN202611101831589601.html"
-      },
-      {
-        "art_code": "AN202611101831582995",
-        "title": "澜起科技:-投资者关系活动记录表(2026-013)",
-        "date": "2026-11-10",
-        "time": "15:33",
-        "category": "调研活动",
-        "codes": [
-          "688008"
-        ],
-        "names": [
-          "澜起科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/688008/AN202611101831582995.html"
-      }
-    ],
-    "reports": [
-      {
-        "code": "001339",
-        "name": "智微智能",
-        "title": "业绩持续高增长，围绕AI全方位布局",
-        "org": "太平洋",
-        "rating": "",
-        "date": "2026-11-10",
-        "digest": ""
-      },
-      {
-        "code": "605117",
-        "name": "德业股份",
-        "title": "公司事件点评报告：储能需求延续增长，渠道与产品协同深化",
-        "org": "华鑫证券",
-        "rating": "",
-        "date": "2026-11-10",
-        "digest": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-11",
     "time": "09:00",
     "period": "早间",
@@ -7487,5 +7278,216 @@
     "period": "早间",
     "announcements": [],
     "reports": []
+  },
+  {
+    "date": "2026-12-28",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [
+      {
+        "art_code": "AN202612281833227783",
+        "title": "金海通:向不特定对象发行可转换公司债券网上中签率及优先配售结果公告",
+        "date": "2026-12-28",
+        "time": "18:51",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612281833227783.html"
+      },
+      {
+        "art_code": "AN202612281833224997",
+        "title": "中国铝业:H股补充通函",
+        "date": "2026-12-28",
+        "time": "17:55",
+        "category": "其他",
+        "codes": [
+          "601600"
+        ],
+        "names": [
+          "中国铝业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/601600/AN202612281833224997.html"
+      },
+      {
+        "art_code": "AN202612281833224897",
+        "title": "厦门钨业:厦门钨业关于公司提起仲裁的进展公告",
+        "date": "2026-12-28",
+        "time": "17:50",
+        "category": "诉讼仲裁",
+        "codes": [
+          "600549"
+        ],
+        "names": [
+          "厦门钨业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612281833224897.html"
+      },
+      {
+        "art_code": "AN202612281833224898",
+        "title": "厦门钨业:兴业证券股份有限公司关于厦门钨业股份有限公司2026年限制性股票激励计划调整及授予相关事项之独立财务顾问报告",
+        "date": "2026-12-28",
+        "time": "17:50",
+        "category": "保荐/核查意见",
+        "codes": [
+          "600549"
+        ],
+        "names": [
+          "厦门钨业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612281833224898.html"
+      },
+      {
+        "art_code": "AN202612281833224891",
+        "title": "厦门钨业:厦门钨业关于2027年度“提质增效重回报”2.0行动方案的公告",
+        "date": "2026-12-28",
+        "time": "17:50",
+        "category": "其他",
+        "codes": [
+          "600549"
+        ],
+        "names": [
+          "厦门钨业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612281833224891.html"
+      },
+      {
+        "art_code": "AN202612281833224894",
+        "title": "厦门钨业:厦门钨业第十届董事会提名与薪酬考核委员会关于公司2026年限制性股票激励计划相关事项的核查意见",
+        "date": "2026-12-28",
+        "time": "17:50",
+        "category": "专项说明/独立意见,保荐/核查意见",
+        "codes": [
+          "600549"
+        ],
+        "names": [
+          "厦门钨业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612281833224894.html"
+      },
+      {
+        "art_code": "AN202612281833224890",
+        "title": "厦门钨业:厦门钨业关于2027年度开展外汇衍生品业务的公告",
+        "date": "2026-12-28",
+        "time": "17:50",
+        "category": "其他",
+        "codes": [
+          "600549"
+        ],
+        "names": [
+          "厦门钨业"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612281833224890.html"
+      },
+      {
+        "art_code": "AN202612281833223230",
+        "title": "华宏科技:股票交易异常波动公告",
+        "date": "2026-12-28",
+        "time": "17:09",
+        "category": "股票交易异常波动",
+        "codes": [
+          "002645"
+        ],
+        "names": [
+          "华宏科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/002645/AN202612281833223230.html"
+      },
+      {
+        "art_code": "AN202612281833222975",
+        "title": "广合科技:中信证券股份有限公司关于广州广合科技股份有限公司2026年度持续督导培训情况的报告",
+        "date": "2026-12-28",
+        "time": "17:05",
+        "category": "保荐/核查意见",
+        "codes": [
+          "001389"
+        ],
+        "names": [
+          "广合科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001389/AN202612281833222975.html"
+      },
+      {
+        "art_code": "AN202612281833222976",
+        "title": "广合科技:中信证券股份有限公司关于广州广合科技股份有限公司2026年度持续督导定期现场检查报告",
+        "date": "2026-12-28",
+        "time": "17:04",
+        "category": "保荐/核查意见",
+        "codes": [
+          "001389"
+        ],
+        "names": [
+          "广合科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001389/AN202612281833222976.html"
+      },
+      {
+        "art_code": "AN202612281833222973",
+        "title": "广合科技:中信证券股份有限公司关于广州广合科技股份有限公司2026年度持续督导工作现场检查结果及提请公司注意事项",
+        "date": "2026-12-28",
+        "time": "17:04",
+        "category": "保荐/核查意见",
+        "codes": [
+          "001389"
+        ],
+        "names": [
+          "广合科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/001389/AN202612281833222973.html"
+      },
+      {
+        "art_code": "AN202612281833218710",
+        "title": "中国巨石:中国巨石关于2026年度第三期绿色科技创新债券发行结果的公告",
+        "date": "2026-12-28",
+        "time": "15:40",
+        "category": "其他",
+        "codes": [
+          "600176"
+        ],
+        "names": [
+          "中国巨石"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600176/AN202612281833218710.html"
+      },
+      {
+        "art_code": "AN202612281833225593",
+        "title": "天华新能:关于募集资金专户完成销户的公告",
+        "date": "2026-12-28",
+        "time": "18:03",
+        "category": "募集资金使用情况报告",
+        "codes": [
+          "300390"
+        ],
+        "names": [
+          "天华新能"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300390/AN202612281833225593.html"
+      }
+    ],
+    "reports": [
+      {
+        "code": "000657",
+        "name": "中钨高新",
+        "title": "中钨高新首次覆盖报告：钨制品龙头全产业链布局持续完善，AI发展打开高端精密刀具成长空间",
+        "org": "诚通证券",
+        "rating": "",
+        "date": "2026-12-28",
+        "digest": "",
+        "infoCode": "AP202612281833219006"
+      },
+      {
+        "code": "300308",
+        "name": "中际旭创",
+        "title": "27年订单情况良好，NPO等新产品预计下半年逐步放量",
+        "org": "群益证券",
+        "rating": "",
+        "date": "2026-12-28",
+        "digest": "",
+        "infoCode": "AP202612281833211911"
+      }
+    ]
   }
 ]
