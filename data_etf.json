@@ -12822,74 +12822,74 @@
     "date": "2026-12-28",
     "top10": [
       {
-        "name": "机床ETF华夏",
-        "code": "159663",
-        "pct": 2.33,
-        "amount": 4321.0,
-        "category": null
-      },
-      {
-        "name": "通信ETF国泰",
-        "code": "515880",
-        "pct": 2.21,
-        "amount": 114061.0,
-        "category": "通信/5G"
-      },
-      {
-        "name": "通信ETF易方达",
-        "code": "562630",
-        "pct": 2.2,
-        "amount": 434.0,
-        "category": "通信/5G"
-      },
-      {
-        "name": "新材料ETF华夏",
-        "code": "516710",
-        "pct": 2.03,
-        "amount": 71.0,
+        "name": "电网设备ETF富国",
+        "code": "562220",
+        "pct": 1.66,
+        "amount": 2338.0,
         "category": null
       },
       {
         "name": "通信ETF嘉实",
         "code": "159695",
-        "pct": 1.98,
-        "amount": 1999.0,
+        "pct": 1.16,
+        "amount": 2470.0,
+        "category": "通信/5G"
+      },
+      {
+        "name": "通信ETF国泰",
+        "code": "515880",
+        "pct": 1.1,
+        "amount": 127267.0,
+        "category": "通信/5G"
+      },
+      {
+        "name": "电网设备ETF国泰",
+        "code": "561380",
+        "pct": 1.09,
+        "amount": 1721.0,
+        "category": null
+      },
+      {
+        "name": "工程机械ETF大成",
+        "code": "159542",
+        "pct": 1.01,
+        "amount": 90.0,
+        "category": "智能制造"
+      },
+      {
+        "name": "通信ETF易方达",
+        "code": "562630",
+        "pct": 0.99,
+        "amount": 496.0,
         "category": "通信/5G"
       },
       {
         "name": "通信ETF富国",
         "code": "159583",
-        "pct": 1.94,
-        "amount": 18114.0,
+        "pct": 0.97,
+        "amount": 20921.0,
         "category": "通信/5G"
       },
       {
-        "name": "创业板成长ETF华夏",
-        "code": "159967",
-        "pct": 1.91,
-        "amount": 36963.0,
-        "category": "创业板"
-      },
-      {
-        "name": "工业母机ETF国泰",
-        "code": "159667",
-        "pct": 1.86,
-        "amount": 4579.0,
+        "name": "工程机械ETF华安",
+        "code": "512420",
+        "pct": 0.93,
+        "amount": 714.0,
         "category": "智能制造"
       },
       {
-        "name": "电网设备ETF富国",
-        "code": "562220",
-        "pct": 1.66,
-        "amount": 2233.0,
-        "category": null
+        "name": "军工龙头ETF富国",
+        "code": "512710",
+        "pct": 0.92,
+        "amount": 17519.0,
+        "category": "军工/航空航天"
       },
       {
-        "name": "通信ETF广发",
-        "code": "159507",
-        "pct": 1.45,
-        "amount": 1219.0,
-        "category": "通信/5G"
+        "name": "电网设备ETF易方达",
+        "code": "560390",
+        "pct": 0.92,
+        "amount": 2982.0,
+        "category": null
       }
     ]
   }
