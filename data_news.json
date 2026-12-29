@@ -1,167 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [
-      {
-        "art_code": "AN202611111831631676",
-        "title": "智微智能:股票交易异常波动公告",
-        "date": "2026-11-12",
-        "time": "18:12",
-        "category": "股票交易异常波动",
-        "codes": [
-          "001339"
-        ],
-        "names": [
-          "智微智能"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001339/AN202611111831631676.html"
-      },
-      {
-        "art_code": "AN202611111831630501",
-        "title": "东山精密:关于召开2026年度第三次临时股东会的通知",
-        "date": "2026-11-12",
-        "time": "17:36",
-        "category": "召开股东大会通知",
-        "codes": [
-          "002384"
-        ],
-        "names": [
-          "东山精密"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002384/AN202611111831630501.html"
-      },
-      {
-        "art_code": "AN202611111831629639",
-        "title": "广合科技:关于取得金融机构股票回购专项贷款承诺函的公告",
-        "date": "2026-11-12",
-        "time": "17:14",
-        "category": "借贷,回购预案,其他",
-        "codes": [
-          "001389"
-        ],
-        "names": [
-          "广合科技"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/001389/AN202611111831629639.html"
-      },
-      {
-        "art_code": "AN202611111831629241",
-        "title": "德业股份:关于部分募集资金专户销户完成的公告",
-        "date": "2026-11-12",
-        "time": "17:09",
-        "category": "募集资金使用情况报告",
-        "codes": [
-          "605117"
-        ],
-        "names": [
-          "德业股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/605117/AN202611111831629241.html"
-      },
-      {
-        "art_code": "AN202611111831625207",
-        "title": "鼎龙股份:关于鼎龙转债预计满足赎回条件的提示性公告",
-        "date": "2026-11-12",
-        "time": "15:48",
-        "category": "其他,赎回提示性公告",
-        "codes": [
-          "300054"
-        ],
-        "names": [
-          "鼎龙股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300054/AN202611111831625207.html"
-      },
-      {
-        "art_code": "AN202611111831620874",
-        "title": "利通电子:利通电子2026年第四次临时股东会会议资料",
-        "date": "2026-11-12",
-        "time": "15:35",
-        "category": "股东大会资料",
-        "codes": [
-          "603629"
-        ],
-        "names": [
-          "利通电子"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/603629/AN202611111831620874.html"
-      },
-      {
-        "art_code": "AN202611111831631995",
-        "title": "协创数据:广东信达律师事务所关于协创数据技术股份有限公司2026年第九次临时股东会的法律意见书",
-        "date": "2026-11-11",
-        "time": "18:22",
-        "category": "法律意见书",
-        "codes": [
-          "300857"
-        ],
-        "names": [
-          "协创数据"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300857/AN202611111831631995.html"
-      },
-      {
-        "art_code": "AN202611111831631980",
-        "title": "协创数据:2026年第九次临时股东会决议公告",
-        "date": "2026-11-11",
-        "time": "18:22",
-        "category": "股东大会决议公告",
-        "codes": [
-          "300857"
-        ],
-        "names": [
-          "协创数据"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300857/AN202611111831631980.html"
-      },
-      {
-        "art_code": "AN202611111831629775",
-        "title": "长芯博创:长芯博创科技股份有限公司关于控股股东权益变动触及1%及5%整数倍的公告",
-        "date": "2026-11-11",
-        "time": "17:15",
-        "category": "权益变动报告书",
-        "codes": [
-          "300548"
-        ],
-        "names": [
-          "长芯博创"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300548/AN202611111831629775.html"
-      },
-      {
-        "art_code": "AN202611111831629776",
-        "title": "长芯博创:长芯博创科技股份有限公司关于控股股东首次增持公司股份及后续增持计划的公告",
-        "date": "2026-11-11",
-        "time": "17:15",
-        "category": "股东/实际控制人股份增持",
-        "codes": [
-          "300548"
-        ],
-        "names": [
-          "长芯博创"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/300548/AN202611111831629776.html"
-      },
-      {
-        "art_code": "AN202611111831628661",
-        "title": "沪电股份:2026年11月11日投资者关系活动记录表",
-        "date": "2026-11-11",
-        "time": "16:58",
-        "category": "调研活动",
-        "codes": [
-          "002463"
-        ],
-        "names": [
-          "沪电股份"
-        ],
-        "url": "https://data.eastmoney.com/notices/detail/002463/AN202611111831628661.html"
-      }
-    ],
-    "reports": []
-  },
-  {
     "date": "2026-11-12",
     "time": "09:00",
     "period": "早间",
@@ -7469,6 +7307,308 @@
     "time": "09:00",
     "period": "早间",
     "announcements": [],
+    "reports": []
+  },
+  {
+    "date": "2026-12-29",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [
+      {
+        "art_code": "AN202612291833321093",
+        "title": "普冉股份:普冉半导体(上海)股份有限公司关于开立募集资金专项账户并签订三方及四方监管协议的公告",
+        "date": "2026-12-29",
+        "time": "19:29",
+        "category": "签订协议",
+        "codes": [
+          "688766"
+        ],
+        "names": [
+          "普冉股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688766/AN202612291833321093.html"
+      },
+      {
+        "art_code": "AN202612291833321089",
+        "title": "普冉股份:国泰海通证券股份有限公司关于普冉半导体(上海)股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金之向特定对象发行A股股票募集配套资金发行过程和认购对象合规性报告",
+        "date": "2026-12-29",
+        "time": "19:29",
+        "category": "其他,保荐/核查意见",
+        "codes": [
+          "688766"
+        ],
+        "names": [
+          "普冉股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688766/AN202612291833321089.html"
+      },
+      {
+        "art_code": "AN202612291833321088",
+        "title": "普冉股份:普冉半导体(上海)股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金之向特定对象发行A股股票募集配套资金发行情况报告书",
+        "date": "2026-12-29",
+        "time": "19:29",
+        "category": "其他增发事项公告,其他",
+        "codes": [
+          "688766"
+        ],
+        "names": [
+          "普冉股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688766/AN202612291833321088.html"
+      },
+      {
+        "art_code": "AN202612291833321091",
+        "title": "普冉股份:普冉半导体(上海)股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金之向特定对象发行股票募集配套资金发行情况报告书披露的提示性公告",
+        "date": "2026-12-29",
+        "time": "19:29",
+        "category": "增发提示性公告,其他",
+        "codes": [
+          "688766"
+        ],
+        "names": [
+          "普冉股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688766/AN202612291833321091.html"
+      },
+      {
+        "art_code": "AN202612291833321090",
+        "title": "普冉股份:普冉半导体(上海)股份有限公司向特定对象发行股票募集资金验资报告",
+        "date": "2026-12-29",
+        "time": "19:29",
+        "category": "保荐/核查意见",
+        "codes": [
+          "688766"
+        ],
+        "names": [
+          "普冉股份"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688766/AN202612291833321090.html"
+      },
+      {
+        "art_code": "AN202612291833320824",
+        "title": "生益科技:生益科技关于苏州生益科技有限公司投资建设科创东区第二工厂项目的公告",
+        "date": "2026-12-29",
+        "time": "19:22",
+        "category": "对外项目投资",
+        "codes": [
+          "600183"
+        ],
+        "names": [
+          "生益科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/600183/AN202612291833320824.html"
+      },
+      {
+        "art_code": "AN202612291833314144",
+        "title": "金海通:向不特定对象发行可转换公司债券网上中签结果公告",
+        "date": "2026-12-29",
+        "time": "17:41",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612291833314144.html"
+      },
+      {
+        "art_code": "AN202612291833314143",
+        "title": "金海通:关于2027年度“提质增效重回报”2.0行动方案的公告",
+        "date": "2026-12-29",
+        "time": "17:41",
+        "category": "其他",
+        "codes": [
+          "603061"
+        ],
+        "names": [
+          "金海通"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603061/AN202612291833314143.html"
+      },
+      {
+        "art_code": "AN202612291833313516",
+        "title": "兆易创新:兆易创新关于使用自有资金、外汇等方式支付募投项目部分款项并以A股募集资金等额置换的公告",
+        "date": "2026-12-29",
+        "time": "17:33",
+        "category": "募集资金使用情况报告",
+        "codes": [
+          "603986"
+        ],
+        "names": [
+          "兆易创新"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603986/AN202612291833313516.html"
+      },
+      {
+        "art_code": "AN202612291833313515",
+        "title": "兆易创新:中国国际金融股份有限公司关于兆易创新科技集团股份有限公司使用自有资金、外汇等方式支付募投项目部分款项并以A股募集资金等额置换的核查意见",
+        "date": "2026-12-29",
+        "time": "17:33",
+        "category": "保荐/核查意见",
+        "codes": [
+          "603986"
+        ],
+        "names": [
+          "兆易创新"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603986/AN202612291833313515.html"
+      },
+      {
+        "art_code": "AN202612291833313517",
+        "title": "兆易创新:兆易创新关于2027年度“提质增效重回报”2.0行动方案的公告",
+        "date": "2026-12-29",
+        "time": "17:32",
+        "category": "其他",
+        "codes": [
+          "603986"
+        ],
+        "names": [
+          "兆易创新"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/603986/AN202612291833313517.html"
+      },
+      {
+        "art_code": "AN202612291833312309",
+        "title": "睿创微纳:关于开展外汇套期保值业务的可行性分析报告",
+        "date": "2026-12-29",
+        "time": "17:24",
+        "category": "其他",
+        "codes": [
+          "688002"
+        ],
+        "names": [
+          "睿创微纳"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688002/AN202612291833312309.html"
+      },
+      {
+        "art_code": "AN202612291833312306",
+        "title": "睿创微纳:关于开展外汇套期保值业务的公告",
+        "date": "2026-12-29",
+        "time": "17:24",
+        "category": "其他,其它",
+        "codes": [
+          "688002"
+        ],
+        "names": [
+          "睿创微纳"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688002/AN202612291833312306.html"
+      },
+      {
+        "art_code": "AN202612291833312307",
+        "title": "睿创微纳:关于聘任公司轮值总经理、副总经理的公告",
+        "date": "2026-12-29",
+        "time": "17:24",
+        "category": "高管人员任职变动,其它",
+        "codes": [
+          "688002"
+        ],
+        "names": [
+          "睿创微纳"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/688002/AN202612291833312307.html"
+      },
+      {
+        "art_code": "AN202612291833298544",
+        "title": "宝鼎科技:关于变更项目合伙人及签字注册会计师的公告",
+        "date": "2026-12-29",
+        "time": "11:51",
+        "category": "公司关联方基本资料变更",
+        "codes": [
+          "002552"
+        ],
+        "names": [
+          "宝鼎科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/002552/AN202612291833298544.html"
+      },
+      {
+        "art_code": "AN202612291833307587",
+        "title": "协创数据:中国银河证券股份有限公司关于协创数据技术股份有限公司向特定对象发行A股股票之发行保荐书",
+        "date": "2026-12-29",
+        "time": "16:26",
+        "category": "发行保荐书",
+        "codes": [
+          "300857"
+        ],
+        "names": [
+          "协创数据"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300857/AN202612291833307587.html"
+      },
+      {
+        "art_code": "AN202612291833307593",
+        "title": "协创数据:关于向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告",
+        "date": "2026-12-29",
+        "time": "16:26",
+        "category": "增发提示性公告",
+        "codes": [
+          "300857"
+        ],
+        "names": [
+          "协创数据"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300857/AN202612291833307593.html"
+      },
+      {
+        "art_code": "AN202612291833307592",
+        "title": "协创数据:协创数据技术股份有限公司2026年度向特定对象发行A股股票募集说明书(注册稿)",
+        "date": "2026-12-29",
+        "time": "16:26",
+        "category": "创业板再融资募集说明书注册稿",
+        "codes": [
+          "300857"
+        ],
+        "names": [
+          "协创数据"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300857/AN202612291833307592.html"
+      },
+      {
+        "art_code": "AN202612291833307590",
+        "title": "协创数据:中国银河证券股份有限公司关于协创数据技术股份有限公司向特定对象发行A股股票之上市保荐书",
+        "date": "2026-12-29",
+        "time": "16:26",
+        "category": "上市保荐书",
+        "codes": [
+          "300857"
+        ],
+        "names": [
+          "协创数据"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300857/AN202612291833307590.html"
+      },
+      {
+        "art_code": "AN202612291833305869",
+        "title": "震裕科技:关于使用部分暂时闲置募集资金进行现金管理的进展公告",
+        "date": "2026-12-29",
+        "time": "15:50",
+        "category": "募集资金使用进展情况,投资理财,其它,募集资金用途",
+        "codes": [
+          "300953"
+        ],
+        "names": [
+          "震裕科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300953/AN202612291833305869.html"
+      },
+      {
+        "art_code": "AN202612291833305797",
+        "title": "震裕科技:关于公司全资子公司拟对外投资的进展公告",
+        "date": "2026-12-29",
+        "time": "15:49",
+        "category": "其他,其它",
+        "codes": [
+          "300953"
+        ],
+        "names": [
+          "震裕科技"
+        ],
+        "url": "https://data.eastmoney.com/notices/detail/300953/AN202612291833305797.html"
+      }
+    ],
     "reports": []
   }
 ]
