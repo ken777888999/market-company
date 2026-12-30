@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-12",
-    "time": "09:00",
-    "period": "早间",
-    "announcements": [],
-    "reports": []
-  },
-  {
-    "date": "2026-11-12",
     "time": "21:00",
     "period": "晚间",
     "announcements": [
@@ -7609,6 +7602,13 @@
         "url": "https://data.eastmoney.com/notices/detail/300953/AN202612291833305797.html"
       }
     ],
+    "reports": []
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:00",
+    "period": "早间",
+    "announcements": [],
     "reports": []
   }
 ]
