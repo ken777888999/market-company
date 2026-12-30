@@ -12967,5 +12967,80 @@
         "category": "云计算/大数据"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "top10": [
+      {
+        "name": "电池ETF广发",
+        "code": "159755",
+        "pct": 2.23,
+        "amount": 15433.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "锂电池ETF工银",
+        "code": "159840",
+        "pct": 2.2,
+        "amount": 3629.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "电池ETF建信",
+        "code": "159775",
+        "pct": 2.14,
+        "amount": 1048.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "电池ETF景顺",
+        "code": "159757",
+        "pct": 2.12,
+        "amount": 492.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "物流ETF富国",
+        "code": "516910",
+        "pct": 1.97,
+        "amount": 626.0,
+        "category": null
+      },
+      {
+        "name": "港股红利低波ETF博时",
+        "code": "513790",
+        "pct": 1.96,
+        "amount": 1090.0,
+        "category": "红利/高股息"
+      },
+      {
+        "name": "物流ETF银华",
+        "code": "516530",
+        "pct": 1.88,
+        "amount": 13.0,
+        "category": null
+      },
+      {
+        "name": "新能源车ETF博时",
+        "code": "159824",
+        "pct": 1.85,
+        "amount": 87.0,
+        "category": "新能源车"
+      },
+      {
+        "name": "电池龙头ETF兴银",
+        "code": "159767",
+        "pct": 1.82,
+        "amount": 93.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "新能源车ETF华夏",
+        "code": "515030",
+        "pct": 1.74,
+        "amount": 5469.0,
+        "category": "新能源车"
+      }
+    ]
   }
 ]
