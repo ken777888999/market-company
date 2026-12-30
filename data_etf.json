@@ -12974,72 +12974,72 @@
       {
         "name": "锂电池ETF工银",
         "code": "159840",
-        "pct": 2.2,
-        "amount": 4540.0,
-        "category": "电池/储能"
-      },
-      {
-        "name": "电池ETF建信",
-        "code": "159775",
-        "pct": 2.14,
-        "amount": 1539.0,
-        "category": "电池/储能"
-      },
-      {
-        "name": "电池ETF广发",
-        "code": "159755",
-        "pct": 2.08,
-        "amount": 23260.0,
-        "category": "电池/储能"
-      },
-      {
-        "name": "港股通央企红利ETF华安",
-        "code": "513920",
-        "pct": 2.04,
-        "amount": 18818.0,
-        "category": "红利/高股息"
-      },
-      {
-        "name": "物流ETF银华",
-        "code": "516530",
-        "pct": 1.98,
-        "amount": 27.0,
-        "category": null
-      },
-      {
-        "name": "电池ETF景顺",
-        "code": "159757",
-        "pct": 1.95,
-        "amount": 698.0,
+        "pct": 3.3,
+        "amount": 5946.0,
         "category": "电池/储能"
       },
       {
         "name": "电池龙头ETF兴银",
         "code": "159767",
-        "pct": 1.82,
-        "amount": 165.0,
+        "pct": 3.27,
+        "amount": 415.0,
         "category": "电池/储能"
       },
       {
-        "name": "港股通消费ETF华夏",
-        "code": "513230",
-        "pct": 1.71,
-        "amount": 2262.0,
-        "category": "消费/白酒"
+        "name": "电池ETF广发",
+        "code": "159755",
+        "pct": 3.12,
+        "amount": 34507.0,
+        "category": "电池/储能"
       },
       {
-        "name": "新能源车ETF汇添富",
-        "code": "516390",
-        "pct": 1.71,
-        "amount": 111.0,
+        "name": "电池ETF建信",
+        "code": "159775",
+        "pct": 3.03,
+        "amount": 2031.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "电池ETF景顺",
+        "code": "159757",
+        "pct": 3.01,
+        "amount": 967.0,
+        "category": "电池/储能"
+      },
+      {
+        "name": "船舶ETF富国",
+        "code": "560710",
+        "pct": 2.86,
+        "amount": 5286.0,
+        "category": null
+      },
+      {
+        "name": "物流ETF银华",
+        "code": "516530",
+        "pct": 2.67,
+        "amount": 75.0,
+        "category": null
+      },
+      {
+        "name": "物流ETF富国",
+        "code": "516910",
+        "pct": 2.65,
+        "amount": 1045.0,
+        "category": null
+      },
+      {
+        "name": "化工ETF富国",
+        "code": "516120",
+        "pct": 2.56,
+        "amount": 3515.0,
+        "category": "化工"
+      },
+      {
+        "name": "新能源车ETF华夏",
+        "code": "515030",
+        "pct": 2.49,
+        "amount": 9805.0,
         "category": "新能源车"
-      },
-      {
-        "name": "港股通红利低波ETF易方达",
-        "code": "159545",
-        "pct": 1.69,
-        "amount": 10414.0,
-        "category": "红利/高股息"
       }
     ]
   }
