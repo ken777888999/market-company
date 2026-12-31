@@ -13047,73 +13047,73 @@
     "date": "2026-12-31",
     "top10": [
       {
-        "name": "信息安全ETF嘉实",
-        "code": "159613",
-        "pct": 8.4,
-        "amount": 38398.0,
-        "category": null
+        "name": "大数据ETF华宝",
+        "code": "516700",
+        "pct": 8.93,
+        "amount": 2589.0,
+        "category": "云计算/大数据"
       },
       {
         "name": "信息安全ETF易方达",
         "code": "562920",
-        "pct": 8.38,
-        "amount": 16379.0,
+        "pct": 8.82,
+        "amount": 26165.0,
         "category": null
+      },
+      {
+        "name": "信息安全ETF嘉实",
+        "code": "159613",
+        "pct": 8.63,
+        "amount": 63677.0,
+        "category": null
+      },
+      {
+        "name": "信创ETF汇添富",
+        "code": "560850",
+        "pct": 8.37,
+        "amount": 1778.0,
+        "category": "计算机/信创"
       },
       {
         "name": "大数据ETF富国",
         "code": "515400",
-        "pct": 7.56,
-        "amount": 12090.0,
-        "category": "云计算/大数据"
-      },
-      {
-        "name": "大数据ETF华宝",
-        "code": "516700",
-        "pct": 7.53,
-        "amount": 2081.0,
+        "pct": 8.36,
+        "amount": 18434.0,
         "category": "云计算/大数据"
       },
       {
         "name": "信创ETF华宝",
         "code": "562030",
-        "pct": 7.49,
-        "amount": 1501.0,
+        "pct": 8.15,
+        "amount": 2119.0,
         "category": "计算机/信创"
-      },
-      {
-        "name": "大数据ETF华夏",
-        "code": "516000",
-        "pct": 7.46,
-        "amount": 4541.0,
-        "category": "云计算/大数据"
       },
       {
         "name": "信创ETF华夏",
         "code": "562570",
-        "pct": 7.32,
-        "amount": 5516.0,
+        "pct": 8.04,
+        "amount": 7045.0,
         "category": "计算机/信创"
       },
       {
-        "name": "信创ETF汇添富",
-        "code": "560850",
-        "pct": 7.14,
-        "amount": 1449.0,
-        "category": "计算机/信创"
+        "name": "云计算ETF广发",
+        "code": "159527",
+        "pct": 7.95,
+        "amount": 1976.0,
+        "category": "云计算/大数据"
+      },
+      {
+        "name": "大数据ETF华夏",
+        "code": "516000",
+        "pct": 7.94,
+        "amount": 5020.0,
+        "category": "云计算/大数据"
       },
       {
         "name": "软件ETF华安",
         "code": "561010",
-        "pct": 6.81,
-        "amount": 3752.0,
-        "category": "计算机/信创"
-      },
-      {
-        "name": "计算机ETF南方",
-        "code": "159586",
-        "pct": 6.79,
-        "amount": 3453.0,
+        "pct": 7.66,
+        "amount": 4500.0,
         "category": "计算机/信创"
       }
     ]
