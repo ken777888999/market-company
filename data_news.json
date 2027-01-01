@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "time": "21:00",
-    "period": "晚间",
-    "announcements": [],
-    "reports": [
-      {
-        "code": "688072",
-        "name": "拓荆科技",
-        "title": "先进设备量产规模扩大，混合键合新品通过验证",
-        "org": "太平洋",
-        "rating": "",
-        "date": "2026-11-14",
-        "digest": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-15",
     "time": "09:00",
     "period": "早间",
@@ -7006,6 +6989,13 @@
         "url": "https://data.eastmoney.com/notices/detail/600584/AN202612311833530284.html"
       }
     ],
+    "reports": []
+  },
+  {
+    "date": "2027-01-01",
+    "time": "21:00",
+    "period": "晚间",
+    "announcements": [],
     "reports": []
   }
 ]
